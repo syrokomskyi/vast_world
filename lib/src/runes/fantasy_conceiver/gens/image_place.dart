@@ -1,6 +1,6 @@
 part of '../../../../runes/fantasy_conceiver.dart';
 
-class ImagePlaceAiGen extends AiGen<Future<Image>, AiGenOptions> {
+class ImagePlaceAiGen extends AiGen<Future<image.Image>, AiGenOptions> {
   const ImagePlaceAiGen({super.fake})
       : super(
           fakeProvider: const ImagePlaceFakeProvider(),
@@ -8,17 +8,17 @@ class ImagePlaceAiGen extends AiGen<Future<Image>, AiGenOptions> {
         );
 }
 
-class ImagePlaceFakeProvider extends FakeProvider<Future<Image>> {
+class ImagePlaceFakeProvider extends FakeProvider<Future<image.Image>> {
   const ImagePlaceFakeProvider() : super(keywordsImages: const ['nature']);
 
   @override
-  Future<Image> get next => genImages.next;
+  Future<image.Image> get next => genImages.next;
 }
 
-class ImagePlaceRealProvider extends RealProvider<Future<Image>> {
+class ImagePlaceRealProvider extends RealProvider<Future<image.Image>> {
   const ImagePlaceRealProvider();
 
   @override
-  Future<Image> get next =>
+  Future<image.Image> get next =>
       throw UnimplementedError(StackTrace.current.toString());
 }

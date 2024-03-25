@@ -25,7 +25,7 @@ class PlaceService extends PlaceServiceBase with ServiceMix {
       ),
     );
     final d = await gen.next!;
-    final bytes = PngEncoder().encode(d);
+    final bytes = image.PngEncoder().encode(d);
 
     // \test
     await pauseInSeconds(3);

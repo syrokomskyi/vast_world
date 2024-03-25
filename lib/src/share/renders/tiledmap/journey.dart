@@ -7,7 +7,7 @@ TiledmapT journeyTiledmapRender(
 ) {
   const configure = TiledmapRenderConfigure();
 
-  ({String pathToFile, Image content}) imageryImageRender(
+  ({String pathToFile, image.Image content}) imageryImageRender(
     Plan spectator,
     Plan watched,
     Plan exposedWatched,
@@ -26,7 +26,7 @@ TiledmapT journeyTiledmapRender(
   XmlDocument xmlRender(
     Plan spectator,
     Plan watched,
-    List<({String pathToFile, Image content})> imageries,
+    List<({String pathToFile, image.Image content})> imageries,
   ) {
     ae(
         watched.exposedIds.length == imageries.length,

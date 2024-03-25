@@ -18,7 +18,7 @@ class NameAndIdPlaceFakeProvider extends FakeProvider<NameAndIdPlaceBase> {
     final numColors = faker.randomGenerator.integer(5, min: 2);
     final pc = colorMap.randomEntries(numColors);
     final predominantColors = {
-      for (final e in pc) e.key: e.value.colorRgbToIntRgb
+      for (final e in pc) e.key: e.value.colorRgbToInt8Rgb
     };
 
     return NameAndIdPlaceBase(

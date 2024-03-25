@@ -2,7 +2,7 @@ part of '../../../../vast_world_share.dart';
 
 typedef TiledmapT = ({
   ({String pathToFile, XmlDocument content}) fileXml,
-  List<({String pathToFile, Image content})> fileImages,
+  List<({String pathToFile, image.Image content})> fileImages,
 });
 
 class TiledmapRenderConfigure extends XmlRenderConfigure {

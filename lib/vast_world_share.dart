@@ -11,7 +11,7 @@ import 'package:dart_helpers/dart_helpers.dart';
 import 'package:dart_tiledmap/dart_tiledmap.dart';
 import 'package:id_gen/id_gen.dart';
 import 'package:id_gen/id_gen_helpers.dart';
-import 'package:image/image.dart';
+import 'package:image/image.dart' as image;
 import 'package:json_dart/json_dart.dart';
 import 'package:logger/logger.dart';
 import 'package:meta/meta.dart';

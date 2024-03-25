@@ -5,7 +5,7 @@ import 'package:base_server/base_server.dart';
 import 'package:dart_helpers/dart_helpers.dart';
 import 'package:grpc/grpc.dart' as grpc;
 import 'package:id_gen/id_gen_helpers.dart';
-import 'package:image/image.dart';
+import 'package:image/image.dart' as image;
 import 'package:thematic_names/thematic_names.dart';
 import 'package:uni_color_name/uni_color_name.dart';
 

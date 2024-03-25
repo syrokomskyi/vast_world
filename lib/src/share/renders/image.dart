@@ -20,7 +20,7 @@ class ImageRenderConfigure extends RenderConfigure {
   final int defaultHeight;
 }
 
-class ImageRenderedData extends RenderedData<Image> {
+class ImageRenderedData extends RenderedData<image.Image> {
   const ImageRenderedData(
     super.spectatorId,
     super.watchedId,
@@ -29,10 +29,10 @@ class ImageRenderedData extends RenderedData<Image> {
   });
 }
 
-Image defaultImage([
+image.Image defaultImage([
   ImageRenderConfigure configure = const ImageRenderConfigure(),
 ]) =>
-    Image(
+    image.Image(
       width: configure.defaultWidth,
       height: configure.defaultHeight,
     );

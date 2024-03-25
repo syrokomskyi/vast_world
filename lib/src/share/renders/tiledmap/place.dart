@@ -7,7 +7,7 @@ TiledmapT placeTiledmapRender(
 ) {
   const configure = TiledmapRenderConfigure();
 
-  ({String pathToFile, Image content}) pictureComponentImageRender(
+  ({String pathToFile, image.Image content}) pictureComponentImageRender(
     Plan spectator,
     Plan watched,
   ) {
@@ -15,7 +15,7 @@ TiledmapT placeTiledmapRender(
 
     return (
       pathToFile: ph.join(watched.id, VMap.defaultPictureFilename),
-      content: picture?.image ?? defaultImage(),
+      content: picture?.value ?? defaultImage(),
     );
   }
 
@@ -76,13 +76,13 @@ TiledmapT placeTiledmapRender(
     return TileMapConverter.convertToTmx(map);
   }
 
-  final image = pictureComponentImageRender(spectator, watched);
+  final rendered = pictureComponentImageRender(spectator, watched);
 
   return (
     fileXml: (
       pathToFile: ph.join(watched.id, VMap.defaultContentFilename),
       content: xmlRender(spectator, watched),
     ),
-    fileImages: [image],
+    fileImages: [rendered],
   );
 }

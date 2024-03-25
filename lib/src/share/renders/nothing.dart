@@ -1,6 +1,6 @@
 part of '../../../vast_world_share.dart';
 
-Image nothingImageRender(
+image.Image nothingImageRender(
   Plan spectator,
   Plan watched,
   Lore lore,

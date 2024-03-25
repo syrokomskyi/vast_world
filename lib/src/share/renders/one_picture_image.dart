@@ -1,6 +1,6 @@
 part of '../../../vast_world_share.dart';
 
-Image onePictureImageRender(
+image.Image onePictureImageRender(
   Plan spectator,
   Plan watched,
 ) {
@@ -8,24 +8,24 @@ Image onePictureImageRender(
 
   final picture = watched.get<PictureComponent>();
   final defaults = defaultImage(configure);
-  var image = picture?.image ?? defaults;
-  final w = image.width.clamp(configure.minWidth, configure.maxWidth);
-  final h = image.height.clamp(configure.minHeight, configure.maxHeight);
+  var img = picture?.value ?? defaults;
+  final w = img.width.clamp(configure.minWidth, configure.maxWidth);
+  final h = img.height.clamp(configure.minHeight, configure.maxHeight);
   final size = fitSize(
-    Vector2(image.width.toDouble(), image.height.toDouble()),
+    Vector2(img.width.toDouble(), img.height.toDouble()),
     Vector2(w.toDouble(), h.toDouble()),
   );
 
-  image = copyResize(
-    image,
+  img = image.copyResize(
+    img,
     width: size.x.toInt(),
     height: size.y.toInt(),
     maintainAspect: true,
-    interpolation: Interpolation.cubic,
+    interpolation: image.Interpolation.cubic,
   );
 
   //image = grayscale(image);
-  image = sepia(image);
+  img = image.sepia(img);
 
-  return image;
+  return img;
 }
