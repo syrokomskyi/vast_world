@@ -20,7 +20,7 @@ packages:
   ai_gen:
     dependency: "direct main"
     description:
-      path: "../ai_gen"
+      path: "../ai-gen"
       relative: true
     source: path
     version: "0.1.0"
@@ -51,7 +51,7 @@ packages:
   astronomical_measurements:
     dependency: "direct main"
     description:
-      path: "../astronomical_measurements"
+      path: "../astronomical-measurements"
       relative: true
     source: path
     version: "0.2.3"
@@ -74,7 +74,7 @@ packages:
   base_server:
     dependency: "direct main"
     description:
-      path: "../base_server"
+      path: "../base-server"
       relative: true
     source: path
     version: "0.1.0"
@@ -161,14 +161,14 @@ packages:
   dart_helpers:
     dependency: "direct main"
     description:
-      path: "../dart_helpers"
+      path: "../dart-helpers"
       relative: true
     source: path
     version: "0.1.0"
   dart_tiledmap:
     dependency: "direct main"
     description:
-      path: "../dart_tiledmap"
+      path: "../dart-tiledmap"
       relative: true
     source: path
     version: "0.12.0"
@@ -657,14 +657,14 @@ packages:
   thematic_images:
     dependency: transitive
     description:
-      path: "../thematic_images"
+      path: "../thematic-images"
       relative: true
     source: path
     version: "0.1.0"
   thematic_names:
     dependency: "direct main"
     description:
-      path: "../thematic_names"
+      path: "../thematic-names"
       relative: true
     source: path
     version: "0.4.1"
@@ -679,7 +679,7 @@ packages:
   uni_color_name:
     dependency: "direct main"
     description:
-      path: "../uni_color_name"
+      path: "../uni-color-name"
       relative: true
     source: path
     version: "0.4.1"
