@@ -7,7 +7,6 @@ import 'package:dart_helpers/dart_helpers.dart' as dh;
 import 'package:grpc/grpc.dart' as grpc;
 import 'package:hydrated_bloc/hydrated_bloc.dart';
 import 'package:json_dart/json_dart.dart';
-import 'package:protobuf/protobuf.dart';
 
 import 'src/share/generated/protos/vw/hermes/client_preset.pb.dart';
 import 'src/share/generated/protos/vw/hermes/client_state.pb.dart';
