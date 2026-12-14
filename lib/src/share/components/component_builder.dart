@@ -182,7 +182,7 @@ class NativeComponentBuilder {
         DescriptionComponent.new,
         GreetingComponent.new,
         IdComponent.new,
-        ListComponent.new,
+        ListComponent<dynamic>.new,
         NameComponent.new,
         NothingComponent.new,
         PictureComponent.new,

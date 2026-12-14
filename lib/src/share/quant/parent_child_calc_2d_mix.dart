@@ -1,9 +1,9 @@
 part of '../../../vast_world_share.dart';
 
-mixin ParentChildCalc2DMix on DEPRECATED_HasGeometry2DMix {
+mixin ParentChildCalc2DMix on DeprecatedHasGeometry2DMix {
   /// An axis size of [child] into the parent.
   /// For example, [DEPRECATED_Imagery] on [Plan].
-  (int, int) axisSizeChildInParent(DEPRECATED_HasGeometry2DMix child) =>
+  (int, int) axisSizeChildInParent(DeprecatedHasGeometry2DMix child) =>
       axisSizeInParent(child.realWidth, (child.axisWidth, child.axisHeight));
 
   (int, int) axisSizeInParent(Unit realWidthChild, (int, int) axisSizeChild) {

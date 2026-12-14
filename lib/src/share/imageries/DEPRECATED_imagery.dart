@@ -3,7 +3,7 @@ part of '../../../vast_world_share.dart';
 // /// The axis size equals to background image size.
 // // ignore: must_be_immutable
 // class DEPRECATED_Imagery extends DEPRECATED_GeometryShape2DQuant
-//     with DEPRECATED_HasGeometry2DMix {
+//     with DeprecatedHasGeometry2DMix {
 //   DEPRECATED_Imagery(
 //     String pathPrefix,
 //     String planHid,

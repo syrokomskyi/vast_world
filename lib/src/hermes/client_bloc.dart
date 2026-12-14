@@ -49,7 +49,7 @@ class DefaultClientBloc extends HydratedBloc<AClientEvent, ClientState> {
     logger.i('$event');
 
     try {
-      return switch (event) {
+      return await switch (event) {
         // initializing events
         InitializingClientEvent e => _onInit(e, emit),
         InitializingMaiaClientEvent e => _onInitializingMaia(e, emit),

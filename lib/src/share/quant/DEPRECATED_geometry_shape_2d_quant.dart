@@ -3,7 +3,7 @@ part of '../../../vast_world_share.dart';
 // // ignore: must_be_immutable
 // abstract class DEPRECATED_GeometryShape2DQuant<C extends Content>
 //     extends DEPRECATED_Quant
-//     with DEPRECATED_HasGeometry2DMix, DEPRECATED_HasShape2DMix {
+//     with DeprecatedHasGeometry2DMix, DeprecatedHasShape2DMix {
 //   DEPRECATED_GeometryShape2DQuant(
 //     super.pathPrefix,
 //     super.hid, {
@@ -20,7 +20,7 @@ part of '../../../vast_world_share.dart';
 //     super.content,
 //   })  : assert(realWidth > 0),
 //         assert(realHeight > 0),
-//         assert(anchor == DEPRECATED_HasGeometry2DMix.defaultAnchor2D,
+//         assert(anchor == DeprecatedHasGeometry2DMix.defaultAnchor2D,
 //             'Not implemented others.'),
 //         assert(scale > 0),
 //         assert(realWidth.type == realHeight.type,

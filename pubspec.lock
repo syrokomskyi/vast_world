@@ -13,10 +13,10 @@ packages:
     dependency: "direct main"
     description:
       name: advance_math
-      sha256: "72dcec8196bc222815c29ed2bcb2c1adfe25cec008612ea2994063acfa68d055"
+      sha256: "32b0bca0923bf2bdc25ba5ced75352ccdd71f5f2ae2a48ce0a9a0114d913e743"
       url: "https://pub.dev"
     source: hosted
-    version: "3.3.8"
+    version: "5.8.2"
   ai_gen:
     dependency: "direct main"
     description:
@@ -118,6 +118,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.4.1"
+  charcode:
+    dependency: transitive
+    description:
+      name: charcode
+      sha256: fb0f1107cac15a5ea6ef0a6ef71a807b9e4267c713bb93e00e92d737cc8dbd8a
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.4.0"
   cli_config:
     dependency: transitive
     description:
@@ -142,6 +150,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.3"
+  code_assets:
+    dependency: transitive
+    description:
+      name: code_assets
+      sha256: "1ef22a0be3af9370bd9481ac76db114db92bfe75d5ca2b2d7bc911764478a4d9"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.0"
   collection:
     dependency: "direct main"
     description:
@@ -174,6 +190,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.8"
+  csv_plus:
+    dependency: transitive
+    description:
+      name: csv_plus
+      sha256: "503dfe093e2e788a2d787ac3d06e3cd5d3ec86b7a9f230a8ae5e56bffa354199"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.13.2"
   dart_helpers:
     dependency: "direct main"
     description:
@@ -188,6 +212,14 @@ packages:
       relative: true
     source: path
     version: "0.12.0"
+  dartframe:
+    dependency: transitive
+    description:
+      name: dartframe
+      sha256: fda6bd6a059d01f9ea0445f7e5594bd5df838dbe9064e50eb0f066583c9b7a62
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.9.1"
   dartx:
     dependency: transitive
     description:
@@ -220,6 +252,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.0"
+  excel_plus:
+    dependency: transitive
+    description:
+      name: excel_plus
+      sha256: c7a0f6b75b3e7c9704a4347deef917db35411e583f5cf22cb153f098155aab15
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.29.4"
   faker:
     dependency: transitive
     description:
@@ -313,6 +353,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.2.3"
+  hooks:
+    dependency: transitive
+    description:
+      name: hooks
+      sha256: eaac480a35ec0814146c2c48d96aaa829e0e44a7662c88ae84c9edf4bc35651f
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.0"
   http:
     dependency: transitive
     description:
@@ -373,10 +421,10 @@ packages:
     dependency: transitive
     description:
       name: intl
-      sha256: "3bc132a9dbce73a7e4a21a17d06e1878839ffbf975568bc875c60537824b0c4d"
+      sha256: "1ca20c894b1717686a2319b8548763d812bc0aabdac580420a44c5178c57a867"
       url: "https://pub.dev"
     source: hosted
-    version: "0.18.1"
+    version: "0.20.3"
   io:
     dependency: transitive
     description:
@@ -465,6 +513,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.0"
+  mysql_client_plus:
+    dependency: transitive
+    description:
+      name: mysql_client_plus
+      sha256: a9760c010854ed24fe46bad968871ac0e1ab491a5e1991dc40c823ce16eede82
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.1.3"
+  native_toolchain_c:
+    dependency: transitive
+    description:
+      name: native_toolchain_c
+      sha256: "120b6fc66acd8a5ddeaeb1e59b78836bb3ec9919bd9d9dfb1e2401985710c2c0"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.19.6"
   oxygen:
     dependency: "direct main"
     description:
@@ -497,6 +561,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "7.3.0"
+  platform:
+    dependency: transitive
+    description:
+      name: platform
+      sha256: a36d119c13416516a7b5913fbe8af8531e11633d784c550b2125f76c758524ec
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.2.0"
+  pointycastle:
+    dependency: transitive
+    description:
+      name: pointycastle
+      sha256: "92aa3841d083cc4b0f4709b5c74fd6409a3e6ba833ffc7dc6a8fee096366acf5"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.0.0"
   pool:
     dependency: transitive
     description:
@@ -513,6 +593,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.5.4"
+  postgres:
+    dependency: transitive
+    description:
+      name: postgres
+      sha256: cdc4cb9c3dccf830780ac5c46672a33d842ca11087ca73e28d2ed7cb6a35e177
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.7.1"
+  process:
+    dependency: transitive
+    description:
+      name: process
+      sha256: "4242ba3508d37e01808bdf71ad1d5bb93a8d671bf2e7450e6b1b353fb0808891"
+      url: "https://pub.dev"
+    source: hosted
+    version: "5.0.6"
   protobuf:
     dependency: "direct main"
     description:
@@ -537,6 +633,22 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.1.10"
+  r_tree:
+    dependency: transitive
+    description:
+      name: r_tree
+      sha256: "6596a34d09f16e876170b564bca79cf37f7d844f2583e8a0281173fbc6adf804"
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.0.3"
+  record_use:
+    dependency: transitive
+    description:
+      name: record_use
+      sha256: "1cb8564af8d43b464294411db9217f5ec04891c6f22ee2c32d73ae05e88a6bd2"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.1.1"
   shelf:
     dependency: transitive
     description:
@@ -606,6 +718,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.10.2"
+  sqlite3:
+    dependency: transitive
+    description:
+      name: sqlite3
+      sha256: "8efa54b108f59226dbbadde218c7949e87ebccbe29eb9fa69d3dede486cb1e7d"
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.9.3"
   stack_trace:
     dependency: transitive
     description:
@@ -708,6 +828,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.6"
+  tuple:
+    dependency: transitive
+    description:
+      name: tuple
+      sha256: a97ce2013f240b2f3807bcbaf218765b6f301c3eff91092bcfa23a039e7dd151
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.0.2"
   typed_data:
     dependency: transitive
     description:
@@ -814,19 +942,18 @@ packages:
   wfile:
     dependency: "direct main"
     description:
-      name: wfile
-      sha256: "0704bb6123788df4425f341d66ebd437cafc3bbe024a7bb3b65ba7e52fca70fa"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.4.4"
+      path: "../wfile"
+      relative: true
+    source: path
+    version: "0.5.4"
   xml:
     dependency: "direct main"
     description:
       name: xml
-      sha256: "971043b3a0d3da28727e40ed3e0b5d18b742fa5a68665cca88e74b7876d5e025"
+      sha256: e50aca797a31e0cc84de6fad87088c28adc6ea9f0cc41528c4218024e2253f59
       url: "https://pub.dev"
     source: hosted
-    version: "6.6.1"
+    version: "7.2.0"
   yaml:
     dependency: transitive
     description:
