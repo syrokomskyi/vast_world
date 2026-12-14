@@ -397,7 +397,7 @@ class NativeComponentBuilder {
     if (extendedBuilders.isNotEmpty) {
       // logger.i('Running extendedRunForComponent(`$id`).'
       //     ' Known builders: `${extendedBuilders.map((b) => b().runtimeType)}`...');
-      final r = extendedRunForComponent(
+      final r = extendedRunForComponent<R>(
         componentId,
         u: u,
         entity: entity,
