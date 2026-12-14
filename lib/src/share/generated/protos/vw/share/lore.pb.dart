@@ -1,65 +1,80 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: vw/share/lore.proto
-//
-// @dart = 2.12
+// Generated from vw/share/lore.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
 import 'package:protobuf/protobuf.dart' as $pb;
 
-import 'plan.pb.dart' as $2;
+import 'plan.pb.dart' as $0;
+
+export 'package:protobuf/protobuf.dart' show GeneratedMessageGenericExtensions;
 
 class LoreBase extends $pb.GeneratedMessage {
   factory LoreBase({
-    $core.Map<$core.String, $2.PlanBase>? plans,
+    $core.Iterable<$core.MapEntry<$core.String, $0.PlanBase>>? plans,
   }) {
-    final $result = create();
-    if (plans != null) {
-      $result.plans.addAll(plans);
-    }
-    return $result;
+    final result = LoreBase._();
+    if (plans != null) result.plans.addEntries(plans);
+    return result;
   }
-  LoreBase._() : super();
-  factory LoreBase.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory LoreBase.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'LoreBase', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.share'), createEmptyInstance: create)
-    ..m<$core.String, $2.PlanBase>(10, _omitFieldNames ? '' : 'plans', entryClassName: 'LoreBase.PlansEntry', keyFieldType: $pb.PbFieldType.OS, valueFieldType: $pb.PbFieldType.OM, valueCreator: $2.PlanBase.create, valueDefaultOrMaker: $2.PlanBase.getDefault, packageName: const $pb.PackageName('vw.share'))
-    ..hasRequiredFields = false
-  ;
+  LoreBase._();
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  LoreBase clone() => LoreBase()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  LoreBase copyWith(void Function(LoreBase) updates) => super.copyWith((message) => updates(message as LoreBase)) as LoreBase;
+  factory LoreBase.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      LoreBase()..mergeFromBuffer(data, registry);
+  factory LoreBase.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      LoreBase()..mergeFromJson(json, registry);
 
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'LoreBase',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.share'),
+      createEmptyInstance: LoreBase.$_createMessage)
+    ..m<$core.String, $0.PlanBase>(10, _omitFieldNames ? '' : 'plans',
+        entryClassName: 'LoreBase.PlansEntry',
+        keyFieldType: $pb.PbFieldType.OS,
+        valueFieldType: $pb.PbFieldType.OM,
+        valueCreator: $0.PlanBase.$_createMessage,
+        valueDefaultOrMaker: $0.PlanBase.getDefault,
+        packageName: const $pb.PackageName('vw.share'))
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  LoreBase clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  LoreBase copyWith(void Function(LoreBase) updates) =>
+      super.copyWith((message) => updates(message as LoreBase)) as LoreBase;
+
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LoreBase() / LoreBase.new instead')
   static LoreBase create() => LoreBase._();
-  LoreBase createEmptyInstance() => create();
-  static $pb.PbList<LoreBase> createRepeated() => $pb.PbList<LoreBase>();
+  static $pb.GeneratedMessage $_createMessage() => LoreBase._();
+  @$core.override
+  LoreBase createEmptyInstance() => LoreBase._();
   @$core.pragma('dart2js:noInline')
-  static LoreBase getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LoreBase>(create);
+  static LoreBase getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<LoreBase>(LoreBase.$_createMessage);
   static LoreBase? _defaultInstance;
 
   /// / <plan_id, PlanBase>
   @$pb.TagNumber(10)
-  $core.Map<$core.String, $2.PlanBase> get plans => $_getMap(0);
+  $pb.PbMap<$core.String, $0.PlanBase> get plans => $_getMap(0);
 }
 
-
-const _omitFieldNames = $core.bool.fromEnvironment('protobuf.omit_field_names');
-const _omitMessageNames = $core.bool.fromEnvironment('protobuf.omit_message_names');
+const $core.bool _omitFieldNames =
+    $core.bool.fromEnvironment('protobuf.omit_field_names');
+const $core.bool _omitMessageNames =
+    $core.bool.fromEnvironment('protobuf.omit_message_names');

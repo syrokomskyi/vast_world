@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: vw/hermes/client_state.proto
-//
-// @dart = 2.12
+// Generated from vw/hermes/client_state.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -17,11 +19,42 @@ import 'dart:typed_data' as $typed_data;
 const ClientStateBase$json = {
   '1': 'ClientStateBase',
   '2': [
-    {'1': 'state', '3': 1, '4': 1, '5': 14, '6': '.vw.hermes.ClientStateEnumBase', '10': 'state'},
+    {
+      '1': 'state',
+      '3': 1,
+      '4': 1,
+      '5': 14,
+      '6': '.vw.hermes.ClientStateEnumBase',
+      '10': 'state'
+    },
     {'1': 'uidDevice', '3': 2, '4': 1, '5': 9, '10': 'uidDevice'},
-    {'1': 'session', '3': 3, '4': 1, '5': 9, '9': 0, '10': 'session', '17': true},
-    {'1': 'session_approved', '3': 4, '4': 1, '5': 8, '9': 1, '10': 'sessionApproved', '17': true},
-    {'1': 'name_server', '3': 100, '4': 1, '5': 9, '9': 2, '10': 'nameServer', '17': true},
+    {
+      '1': 'session',
+      '3': 3,
+      '4': 1,
+      '5': 9,
+      '9': 0,
+      '10': 'session',
+      '17': true
+    },
+    {
+      '1': 'session_approved',
+      '3': 4,
+      '4': 1,
+      '5': 8,
+      '9': 1,
+      '10': 'sessionApproved',
+      '17': true
+    },
+    {
+      '1': 'name_server',
+      '3': 100,
+      '4': 1,
+      '5': 9,
+      '9': 2,
+      '10': 'nameServer',
+      '17': true
+    },
     {'1': 'current_plan_id', '3': 200, '4': 1, '5': 9, '10': 'currentPlanId'},
   ],
   '8': [
@@ -39,4 +72,3 @@ final $typed_data.Uint8List clientStateBaseDescriptor = $convert.base64Decode(
     'lvbkFwcHJvdmVkiAEBEiQKC25hbWVfc2VydmVyGGQgASgJSAJSCm5hbWVTZXJ2ZXKIAQESJwoP'
     'Y3VycmVudF9wbGFuX2lkGMgBIAEoCVINY3VycmVudFBsYW5JZEIKCghfc2Vzc2lvbkITChFfc2'
     'Vzc2lvbl9hcHByb3ZlZEIOCgxfbmFtZV9zZXJ2ZXI=');
-

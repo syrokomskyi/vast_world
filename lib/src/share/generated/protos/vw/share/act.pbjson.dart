@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: vw/share/act.proto
-//
-// @dart = 2.12
+// Generated from vw/share/act.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -17,12 +19,50 @@ import 'dart:typed_data' as $typed_data;
 const ActBase$json = {
   '1': 'ActBase',
   '2': [
-    {'1': 'debug_name', '3': 1, '4': 1, '5': 9, '9': 0, '10': 'debugName', '17': true},
+    {
+      '1': 'debug_name',
+      '3': 1,
+      '4': 1,
+      '5': 9,
+      '9': 0,
+      '10': 'debugName',
+      '17': true
+    },
     {'1': 'uid', '3': 2, '4': 1, '5': 9, '10': 'uid'},
-    {'1': 'type', '3': 6, '4': 1, '5': 14, '6': '.vw.share.ActTypeEnumBase', '10': 'type'},
-    {'1': 'spectator_id', '3': 11, '4': 1, '5': 9, '9': 1, '10': 'spectatorId', '17': true},
-    {'1': 'plan_id', '3': 12, '4': 1, '5': 9, '9': 2, '10': 'planId', '17': true},
-    {'1': 'components', '3': 20, '4': 3, '5': 11, '6': '.vw.share.ActBase.ComponentsEntry', '10': 'components'},
+    {
+      '1': 'type',
+      '3': 6,
+      '4': 1,
+      '5': 14,
+      '6': '.vw.share.ActTypeEnumBase',
+      '10': 'type'
+    },
+    {
+      '1': 'spectator_id',
+      '3': 11,
+      '4': 1,
+      '5': 9,
+      '9': 1,
+      '10': 'spectatorId',
+      '17': true
+    },
+    {
+      '1': 'plan_id',
+      '3': 12,
+      '4': 1,
+      '5': 9,
+      '9': 2,
+      '10': 'planId',
+      '17': true
+    },
+    {
+      '1': 'components',
+      '3': 20,
+      '4': 3,
+      '5': 11,
+      '6': '.vw.share.ActBase.ComponentsEntry',
+      '10': 'components'
+    },
   ],
   '3': [ActBase_ComponentsEntry$json],
   '8': [
@@ -37,7 +77,14 @@ const ActBase_ComponentsEntry$json = {
   '1': 'ComponentsEntry',
   '2': [
     {'1': 'key', '3': 1, '4': 1, '5': 9, '10': 'key'},
-    {'1': 'value', '3': 2, '4': 1, '5': 11, '6': '.vw.share.ComponentBase', '10': 'value'},
+    {
+      '1': 'value',
+      '3': 2,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.share.ComponentBase',
+      '10': 'value'
+    },
   ],
   '7': {'7': true},
 };
@@ -51,4 +98,3 @@ final $typed_data.Uint8List actBaseDescriptor = $convert.base64Decode(
     'bXBvbmVudHNFbnRyeVIKY29tcG9uZW50cxpWCg9Db21wb25lbnRzRW50cnkSEAoDa2V5GAEgAS'
     'gJUgNrZXkSLQoFdmFsdWUYAiABKAsyFy52dy5zaGFyZS5Db21wb25lbnRCYXNlUgV2YWx1ZToC'
     'OAFCDQoLX2RlYnVnX25hbWVCDwoNX3NwZWN0YXRvcl9pZEIKCghfcGxhbl9pZA==');
-

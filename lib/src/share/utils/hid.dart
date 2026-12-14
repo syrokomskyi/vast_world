@@ -3,7 +3,7 @@ part of '../../../vast_world_share.dart';
 /// See [genPlanUid].
 String genHid(String s) => _genHid.get(s);
 
-const _genHid = HumanIdGen(
+final _genHid = HumanIdGen(
   options: HumanIdGenOptions(
     separator: '_',
     lowerCase: true,

@@ -18,7 +18,7 @@ class NameAndIdPlaceFakeProvider extends FakeProvider<NameAndIdPlaceBase> {
     final numColors = faker.randomGenerator.integer(5, min: 2);
     final pc = colorMap.randomEntries(numColors);
     final predominantColors = {
-      for (final e in pc) e.key: e.value.colorRgbToInt8Rgb
+      for (final e in pc) e.key: e.value.rgbInt8
     };
 
     return NameAndIdPlaceBase(
@@ -26,7 +26,7 @@ class NameAndIdPlaceFakeProvider extends FakeProvider<NameAndIdPlaceBase> {
       planUid: 'p-$genUuid',
       title: title,
       description: faker.lorem.sentences(6).join(' '),
-      predominantColors: predominantColors,
+      predominantColors: predominantColors.entries,
     );
   }
 }

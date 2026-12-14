@@ -35,7 +35,7 @@ dependencies:
     path: ../dart_helpers
   dart_tiledmap:
     path: ../dart_tiledmap
-  grpc: ^3.2.4
+  grpc: ^5.2.1
   hydrated_bloc: ^9.1.5
   id_gen: ^0.7.2
   image: ^4.1.7
@@ -44,7 +44,7 @@ dependencies:
   meta: ">=1.10.0 <3.0.0"
   oxygen: ^0.3.1
   path: ">=1.8.0 <3.0.0"
-  protobuf: ^3.1.0
+  protobuf: ^6.0.0
   thematic_names:
     path: ../thematic_names
   uni_color_name:

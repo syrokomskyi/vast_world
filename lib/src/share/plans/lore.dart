@@ -29,7 +29,7 @@ class Lore {
   /// This lore converted to [LoreBase].
   /// See [jsonAsBase].
   LoreBase get base => LoreBase(
-        plans: {for (final p in plans.entries) p.key: p.value.base},
+        plans: {for (final p in plans.entries) p.key: p.value.base}.entries,
       );
 
   /// Count of [plans] into the [Lore].
@@ -137,7 +137,7 @@ LoreBase jsonAsLoreBase(JsonMap json) => switch (json) {
           plans: {
             for (final p in plans.entries)
               p.key!: PlanBase.create()..mergeFromProto3Json(p.value as JsonMap)
-          },
+          }.entries,
         ),
       _ => throw IllegalArgumentError('json', json.sjson, StackTrace.current),
     };

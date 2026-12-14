@@ -1,13 +1,14 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: vw/maia/service.proto
-//
-// @dart = 2.12
+// Generated from vw/maia/service.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
@@ -18,73 +19,80 @@ import '../share/plan.pb.dart' as $3;
 import '../share/server_answer.pb.dart' as $2;
 import 'server_options.pb.dart' as $1;
 
+export 'package:protobuf/protobuf.dart' show GeneratedMessageGenericExtensions;
+
 class ClaimSessionRequest extends $pb.GeneratedMessage {
   factory ClaimSessionRequest({
     $core.String? uidDevice,
     $1.ServerOptionsBase? options,
     $core.bool? fixedSession,
   }) {
-    final $result = create();
-    if (uidDevice != null) {
-      $result.uidDevice = uidDevice;
-    }
-    if (options != null) {
-      $result.options = options;
-    }
-    if (fixedSession != null) {
-      $result.fixedSession = fixedSession;
-    }
-    return $result;
+    final result = ClaimSessionRequest._();
+    if (uidDevice != null) result.uidDevice = uidDevice;
+    if (options != null) result.options = options;
+    if (fixedSession != null) result.fixedSession = fixedSession;
+    return result;
   }
-  ClaimSessionRequest._() : super();
-  factory ClaimSessionRequest.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory ClaimSessionRequest.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ClaimSessionRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  ClaimSessionRequest._();
+
+  factory ClaimSessionRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ClaimSessionRequest()..mergeFromBuffer(data, registry);
+  factory ClaimSessionRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ClaimSessionRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'ClaimSessionRequest',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: ClaimSessionRequest.$_createMessage)
     ..aOS(4, _omitFieldNames ? '' : 'uidDevice')
-    ..aOM<$1.ServerOptionsBase>(5, _omitFieldNames ? '' : 'options', subBuilder: $1.ServerOptionsBase.create)
+    ..aOM<$1.ServerOptionsBase>(5, _omitFieldNames ? '' : 'options',
+        subBuilder: $1.ServerOptionsBase.$_createMessage)
     ..aOB(6, _omitFieldNames ? '' : 'fixedSession')
-    ..hasRequiredFields = false
-  ;
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  ClaimSessionRequest clone() => ClaimSessionRequest()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  ClaimSessionRequest copyWith(void Function(ClaimSessionRequest) updates) => super.copyWith((message) => updates(message as ClaimSessionRequest)) as ClaimSessionRequest;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ClaimSessionRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ClaimSessionRequest copyWith(void Function(ClaimSessionRequest) updates) =>
+      super.copyWith((message) => updates(message as ClaimSessionRequest))
+          as ClaimSessionRequest;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use ClaimSessionRequest() / ClaimSessionRequest.new instead')
   static ClaimSessionRequest create() => ClaimSessionRequest._();
-  ClaimSessionRequest createEmptyInstance() => create();
-  static $pb.PbList<ClaimSessionRequest> createRepeated() => $pb.PbList<ClaimSessionRequest>();
+  static $pb.GeneratedMessage $_createMessage() => ClaimSessionRequest._();
+  @$core.override
+  ClaimSessionRequest createEmptyInstance() => ClaimSessionRequest._();
   @$core.pragma('dart2js:noInline')
-  static ClaimSessionRequest getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ClaimSessionRequest>(create);
+  static ClaimSessionRequest getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<ClaimSessionRequest>(
+          ClaimSessionRequest.$_createMessage);
   static ClaimSessionRequest? _defaultInstance;
 
   @$pb.TagNumber(4)
   $core.String get uidDevice => $_getSZ(0);
   @$pb.TagNumber(4)
-  set uidDevice($core.String v) { $_setString(0, v); }
+  set uidDevice($core.String value) => $_setString(0, value);
   @$pb.TagNumber(4)
   $core.bool hasUidDevice() => $_has(0);
   @$pb.TagNumber(4)
-  void clearUidDevice() => clearField(4);
+  void clearUidDevice() => $_clearField(4);
 
   @$pb.TagNumber(5)
   $1.ServerOptionsBase get options => $_getN(1);
   @$pb.TagNumber(5)
-  set options($1.ServerOptionsBase v) { setField(5, v); }
+  set options($1.ServerOptionsBase value) => $_setField(5, value);
   @$pb.TagNumber(5)
   $core.bool hasOptions() => $_has(1);
   @$pb.TagNumber(5)
-  void clearOptions() => clearField(5);
+  void clearOptions() => $_clearField(5);
   @$pb.TagNumber(5)
   $1.ServerOptionsBase ensureOptions() => $_ensure(1);
 
@@ -93,61 +101,69 @@ class ClaimSessionRequest extends $pb.GeneratedMessage {
   @$pb.TagNumber(6)
   $core.bool get fixedSession => $_getBF(2);
   @$pb.TagNumber(6)
-  set fixedSession($core.bool v) { $_setBool(2, v); }
+  set fixedSession($core.bool value) => $_setBool(2, value);
   @$pb.TagNumber(6)
   $core.bool hasFixedSession() => $_has(2);
   @$pb.TagNumber(6)
-  void clearFixedSession() => clearField(6);
+  void clearFixedSession() => $_clearField(6);
 }
 
 class ClaimSessionResponse extends $pb.GeneratedMessage {
   factory ClaimSessionResponse({
     $core.String? issuedSession,
   }) {
-    final $result = create();
-    if (issuedSession != null) {
-      $result.issuedSession = issuedSession;
-    }
-    return $result;
+    final result = ClaimSessionResponse._();
+    if (issuedSession != null) result.issuedSession = issuedSession;
+    return result;
   }
-  ClaimSessionResponse._() : super();
-  factory ClaimSessionResponse.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory ClaimSessionResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ClaimSessionResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  ClaimSessionResponse._();
+
+  factory ClaimSessionResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ClaimSessionResponse()..mergeFromBuffer(data, registry);
+  factory ClaimSessionResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ClaimSessionResponse()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'ClaimSessionResponse',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: ClaimSessionResponse.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'issuedSession')
-    ..hasRequiredFields = false
-  ;
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  ClaimSessionResponse clone() => ClaimSessionResponse()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  ClaimSessionResponse copyWith(void Function(ClaimSessionResponse) updates) => super.copyWith((message) => updates(message as ClaimSessionResponse)) as ClaimSessionResponse;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ClaimSessionResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ClaimSessionResponse copyWith(void Function(ClaimSessionResponse) updates) =>
+      super.copyWith((message) => updates(message as ClaimSessionResponse))
+          as ClaimSessionResponse;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ClaimSessionResponse() / ClaimSessionResponse.new instead')
   static ClaimSessionResponse create() => ClaimSessionResponse._();
-  ClaimSessionResponse createEmptyInstance() => create();
-  static $pb.PbList<ClaimSessionResponse> createRepeated() => $pb.PbList<ClaimSessionResponse>();
+  static $pb.GeneratedMessage $_createMessage() => ClaimSessionResponse._();
+  @$core.override
+  ClaimSessionResponse createEmptyInstance() => ClaimSessionResponse._();
   @$core.pragma('dart2js:noInline')
-  static ClaimSessionResponse getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ClaimSessionResponse>(create);
+  static ClaimSessionResponse getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<ClaimSessionResponse>(
+          ClaimSessionResponse.$_createMessage);
   static ClaimSessionResponse? _defaultInstance;
 
   @$pb.TagNumber(3)
   $core.String get issuedSession => $_getSZ(0);
   @$pb.TagNumber(3)
-  set issuedSession($core.String v) { $_setString(0, v); }
+  set issuedSession($core.String value) => $_setString(0, value);
   @$pb.TagNumber(3)
   $core.bool hasIssuedSession() => $_has(0);
   @$pb.TagNumber(3)
-  void clearIssuedSession() => clearField(3);
+  void clearIssuedSession() => $_clearField(3);
 }
 
 class ApproveSessionRequest extends $pb.GeneratedMessage {
@@ -155,213 +171,247 @@ class ApproveSessionRequest extends $pb.GeneratedMessage {
     $core.String? session,
     $core.String? uidDevice,
   }) {
-    final $result = create();
-    if (session != null) {
-      $result.session = session;
-    }
-    if (uidDevice != null) {
-      $result.uidDevice = uidDevice;
-    }
-    return $result;
+    final result = ApproveSessionRequest._();
+    if (session != null) result.session = session;
+    if (uidDevice != null) result.uidDevice = uidDevice;
+    return result;
   }
-  ApproveSessionRequest._() : super();
-  factory ApproveSessionRequest.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory ApproveSessionRequest.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ApproveSessionRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  ApproveSessionRequest._();
+
+  factory ApproveSessionRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ApproveSessionRequest()..mergeFromBuffer(data, registry);
+  factory ApproveSessionRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ApproveSessionRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'ApproveSessionRequest',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: ApproveSessionRequest.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'session')
     ..aOS(4, _omitFieldNames ? '' : 'uidDevice')
-    ..hasRequiredFields = false
-  ;
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  ApproveSessionRequest clone() => ApproveSessionRequest()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  ApproveSessionRequest copyWith(void Function(ApproveSessionRequest) updates) => super.copyWith((message) => updates(message as ApproveSessionRequest)) as ApproveSessionRequest;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ApproveSessionRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ApproveSessionRequest copyWith(
+          void Function(ApproveSessionRequest) updates) =>
+      super.copyWith((message) => updates(message as ApproveSessionRequest))
+          as ApproveSessionRequest;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ApproveSessionRequest() / ApproveSessionRequest.new instead')
   static ApproveSessionRequest create() => ApproveSessionRequest._();
-  ApproveSessionRequest createEmptyInstance() => create();
-  static $pb.PbList<ApproveSessionRequest> createRepeated() => $pb.PbList<ApproveSessionRequest>();
+  static $pb.GeneratedMessage $_createMessage() => ApproveSessionRequest._();
+  @$core.override
+  ApproveSessionRequest createEmptyInstance() => ApproveSessionRequest._();
   @$core.pragma('dart2js:noInline')
-  static ApproveSessionRequest getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ApproveSessionRequest>(create);
+  static ApproveSessionRequest getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<ApproveSessionRequest>(
+          ApproveSessionRequest.$_createMessage);
   static ApproveSessionRequest? _defaultInstance;
 
   @$pb.TagNumber(3)
   $core.String get session => $_getSZ(0);
   @$pb.TagNumber(3)
-  set session($core.String v) { $_setString(0, v); }
+  set session($core.String value) => $_setString(0, value);
   @$pb.TagNumber(3)
   $core.bool hasSession() => $_has(0);
   @$pb.TagNumber(3)
-  void clearSession() => clearField(3);
+  void clearSession() => $_clearField(3);
 
   @$pb.TagNumber(4)
   $core.String get uidDevice => $_getSZ(1);
   @$pb.TagNumber(4)
-  set uidDevice($core.String v) { $_setString(1, v); }
+  set uidDevice($core.String value) => $_setString(1, value);
   @$pb.TagNumber(4)
   $core.bool hasUidDevice() => $_has(1);
   @$pb.TagNumber(4)
-  void clearUidDevice() => clearField(4);
+  void clearUidDevice() => $_clearField(4);
 }
 
 class ApproveSessionResponse extends $pb.GeneratedMessage {
   factory ApproveSessionResponse({
     $core.bool? approved,
   }) {
-    final $result = create();
-    if (approved != null) {
-      $result.approved = approved;
-    }
-    return $result;
+    final result = ApproveSessionResponse._();
+    if (approved != null) result.approved = approved;
+    return result;
   }
-  ApproveSessionResponse._() : super();
-  factory ApproveSessionResponse.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory ApproveSessionResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ApproveSessionResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  ApproveSessionResponse._();
+
+  factory ApproveSessionResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ApproveSessionResponse()..mergeFromBuffer(data, registry);
+  factory ApproveSessionResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ApproveSessionResponse()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'ApproveSessionResponse',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: ApproveSessionResponse.$_createMessage)
     ..aOB(1, _omitFieldNames ? '' : 'approved')
-    ..hasRequiredFields = false
-  ;
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  ApproveSessionResponse clone() => ApproveSessionResponse()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  ApproveSessionResponse copyWith(void Function(ApproveSessionResponse) updates) => super.copyWith((message) => updates(message as ApproveSessionResponse)) as ApproveSessionResponse;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ApproveSessionResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ApproveSessionResponse copyWith(
+          void Function(ApproveSessionResponse) updates) =>
+      super.copyWith((message) => updates(message as ApproveSessionResponse))
+          as ApproveSessionResponse;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ApproveSessionResponse() / ApproveSessionResponse.new instead')
   static ApproveSessionResponse create() => ApproveSessionResponse._();
-  ApproveSessionResponse createEmptyInstance() => create();
-  static $pb.PbList<ApproveSessionResponse> createRepeated() => $pb.PbList<ApproveSessionResponse>();
+  static $pb.GeneratedMessage $_createMessage() => ApproveSessionResponse._();
+  @$core.override
+  ApproveSessionResponse createEmptyInstance() => ApproveSessionResponse._();
   @$core.pragma('dart2js:noInline')
-  static ApproveSessionResponse getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ApproveSessionResponse>(create);
+  static ApproveSessionResponse getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<ApproveSessionResponse>(
+          ApproveSessionResponse.$_createMessage);
   static ApproveSessionResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
   $core.bool get approved => $_getBF(0);
   @$pb.TagNumber(1)
-  set approved($core.bool v) { $_setBool(0, v); }
+  set approved($core.bool value) => $_setBool(0, value);
   @$pb.TagNumber(1)
   $core.bool hasApproved() => $_has(0);
   @$pb.TagNumber(1)
-  void clearApproved() => clearField(1);
+  void clearApproved() => $_clearField(1);
 }
 
 class GetAboutServerRequest extends $pb.GeneratedMessage {
   factory GetAboutServerRequest({
     $core.String? session,
   }) {
-    final $result = create();
-    if (session != null) {
-      $result.session = session;
-    }
-    return $result;
+    final result = GetAboutServerRequest._();
+    if (session != null) result.session = session;
+    return result;
   }
-  GetAboutServerRequest._() : super();
-  factory GetAboutServerRequest.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory GetAboutServerRequest.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetAboutServerRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  GetAboutServerRequest._();
+
+  factory GetAboutServerRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetAboutServerRequest()..mergeFromBuffer(data, registry);
+  factory GetAboutServerRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetAboutServerRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'GetAboutServerRequest',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: GetAboutServerRequest.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'session')
-    ..hasRequiredFields = false
-  ;
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  GetAboutServerRequest clone() => GetAboutServerRequest()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  GetAboutServerRequest copyWith(void Function(GetAboutServerRequest) updates) => super.copyWith((message) => updates(message as GetAboutServerRequest)) as GetAboutServerRequest;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetAboutServerRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetAboutServerRequest copyWith(
+          void Function(GetAboutServerRequest) updates) =>
+      super.copyWith((message) => updates(message as GetAboutServerRequest))
+          as GetAboutServerRequest;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetAboutServerRequest() / GetAboutServerRequest.new instead')
   static GetAboutServerRequest create() => GetAboutServerRequest._();
-  GetAboutServerRequest createEmptyInstance() => create();
-  static $pb.PbList<GetAboutServerRequest> createRepeated() => $pb.PbList<GetAboutServerRequest>();
+  static $pb.GeneratedMessage $_createMessage() => GetAboutServerRequest._();
+  @$core.override
+  GetAboutServerRequest createEmptyInstance() => GetAboutServerRequest._();
   @$core.pragma('dart2js:noInline')
-  static GetAboutServerRequest getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<GetAboutServerRequest>(create);
+  static GetAboutServerRequest getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<GetAboutServerRequest>(
+          GetAboutServerRequest.$_createMessage);
   static GetAboutServerRequest? _defaultInstance;
 
   @$pb.TagNumber(3)
   $core.String get session => $_getSZ(0);
   @$pb.TagNumber(3)
-  set session($core.String v) { $_setString(0, v); }
+  set session($core.String value) => $_setString(0, value);
   @$pb.TagNumber(3)
   $core.bool hasSession() => $_has(0);
   @$pb.TagNumber(3)
-  void clearSession() => clearField(3);
+  void clearSession() => $_clearField(3);
 }
 
 class GetAboutServerResponse extends $pb.GeneratedMessage {
   factory GetAboutServerResponse({
     $core.String? name,
   }) {
-    final $result = create();
-    if (name != null) {
-      $result.name = name;
-    }
-    return $result;
+    final result = GetAboutServerResponse._();
+    if (name != null) result.name = name;
+    return result;
   }
-  GetAboutServerResponse._() : super();
-  factory GetAboutServerResponse.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory GetAboutServerResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'GetAboutServerResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  GetAboutServerResponse._();
+
+  factory GetAboutServerResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetAboutServerResponse()..mergeFromBuffer(data, registry);
+  factory GetAboutServerResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetAboutServerResponse()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'GetAboutServerResponse',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: GetAboutServerResponse.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
-    ..hasRequiredFields = false
-  ;
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  GetAboutServerResponse clone() => GetAboutServerResponse()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  GetAboutServerResponse copyWith(void Function(GetAboutServerResponse) updates) => super.copyWith((message) => updates(message as GetAboutServerResponse)) as GetAboutServerResponse;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetAboutServerResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetAboutServerResponse copyWith(
+          void Function(GetAboutServerResponse) updates) =>
+      super.copyWith((message) => updates(message as GetAboutServerResponse))
+          as GetAboutServerResponse;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetAboutServerResponse() / GetAboutServerResponse.new instead')
   static GetAboutServerResponse create() => GetAboutServerResponse._();
-  GetAboutServerResponse createEmptyInstance() => create();
-  static $pb.PbList<GetAboutServerResponse> createRepeated() => $pb.PbList<GetAboutServerResponse>();
+  static $pb.GeneratedMessage $_createMessage() => GetAboutServerResponse._();
+  @$core.override
+  GetAboutServerResponse createEmptyInstance() => GetAboutServerResponse._();
   @$core.pragma('dart2js:noInline')
-  static GetAboutServerResponse getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<GetAboutServerResponse>(create);
+  static GetAboutServerResponse getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<GetAboutServerResponse>(
+          GetAboutServerResponse.$_createMessage);
   static GetAboutServerResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
   $core.String get name => $_getSZ(0);
   @$pb.TagNumber(1)
-  set name($core.String v) { $_setString(0, v); }
+  set name($core.String value) => $_setString(0, value);
   @$pb.TagNumber(1)
   $core.bool hasName() => $_has(0);
   @$pb.TagNumber(1)
-  void clearName() => clearField(1);
+  void clearName() => $_clearField(1);
 }
 
 class HasPlanRequest extends $pb.GeneratedMessage {
@@ -369,63 +419,68 @@ class HasPlanRequest extends $pb.GeneratedMessage {
     $core.String? session,
     $core.String? planId,
   }) {
-    final $result = create();
-    if (session != null) {
-      $result.session = session;
-    }
-    if (planId != null) {
-      $result.planId = planId;
-    }
-    return $result;
+    final result = HasPlanRequest._();
+    if (session != null) result.session = session;
+    if (planId != null) result.planId = planId;
+    return result;
   }
-  HasPlanRequest._() : super();
-  factory HasPlanRequest.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory HasPlanRequest.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'HasPlanRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  HasPlanRequest._();
+
+  factory HasPlanRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      HasPlanRequest()..mergeFromBuffer(data, registry);
+  factory HasPlanRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      HasPlanRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'HasPlanRequest',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: HasPlanRequest.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'session')
     ..aOS(4, _omitFieldNames ? '' : 'planId')
-    ..hasRequiredFields = false
-  ;
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  HasPlanRequest clone() => HasPlanRequest()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  HasPlanRequest copyWith(void Function(HasPlanRequest) updates) => super.copyWith((message) => updates(message as HasPlanRequest)) as HasPlanRequest;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  HasPlanRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  HasPlanRequest copyWith(void Function(HasPlanRequest) updates) =>
+      super.copyWith((message) => updates(message as HasPlanRequest))
+          as HasPlanRequest;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use HasPlanRequest() / HasPlanRequest.new instead')
   static HasPlanRequest create() => HasPlanRequest._();
-  HasPlanRequest createEmptyInstance() => create();
-  static $pb.PbList<HasPlanRequest> createRepeated() => $pb.PbList<HasPlanRequest>();
+  static $pb.GeneratedMessage $_createMessage() => HasPlanRequest._();
+  @$core.override
+  HasPlanRequest createEmptyInstance() => HasPlanRequest._();
   @$core.pragma('dart2js:noInline')
-  static HasPlanRequest getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<HasPlanRequest>(create);
+  static HasPlanRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<HasPlanRequest>(
+          HasPlanRequest.$_createMessage);
   static HasPlanRequest? _defaultInstance;
 
   @$pb.TagNumber(3)
   $core.String get session => $_getSZ(0);
   @$pb.TagNumber(3)
-  set session($core.String v) { $_setString(0, v); }
+  set session($core.String value) => $_setString(0, value);
   @$pb.TagNumber(3)
   $core.bool hasSession() => $_has(0);
   @$pb.TagNumber(3)
-  void clearSession() => clearField(3);
+  void clearSession() => $_clearField(3);
 
   @$pb.TagNumber(4)
   $core.String get planId => $_getSZ(1);
   @$pb.TagNumber(4)
-  set planId($core.String v) { $_setString(1, v); }
+  set planId($core.String value) => $_setString(1, value);
   @$pb.TagNumber(4)
   $core.bool hasPlanId() => $_has(1);
   @$pb.TagNumber(4)
-  void clearPlanId() => clearField(4);
+  void clearPlanId() => $_clearField(4);
 }
 
 class HasPlanResponse extends $pb.GeneratedMessage {
@@ -433,63 +488,69 @@ class HasPlanResponse extends $pb.GeneratedMessage {
     $core.bool? has,
     $2.ServerAnswer? answer,
   }) {
-    final $result = create();
-    if (has != null) {
-      $result.has = has;
-    }
-    if (answer != null) {
-      $result.answer = answer;
-    }
-    return $result;
+    final result = HasPlanResponse._();
+    if (has != null) result.has = has;
+    if (answer != null) result.answer = answer;
+    return result;
   }
-  HasPlanResponse._() : super();
-  factory HasPlanResponse.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory HasPlanResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'HasPlanResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  HasPlanResponse._();
+
+  factory HasPlanResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      HasPlanResponse()..mergeFromBuffer(data, registry);
+  factory HasPlanResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      HasPlanResponse()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'HasPlanResponse',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: HasPlanResponse.$_createMessage)
     ..aOB(4, _omitFieldNames ? '' : 'has')
-    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer', subBuilder: $2.ServerAnswer.create)
-    ..hasRequiredFields = false
-  ;
+    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer',
+        subBuilder: $2.ServerAnswer.$_createMessage)
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  HasPlanResponse clone() => HasPlanResponse()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  HasPlanResponse copyWith(void Function(HasPlanResponse) updates) => super.copyWith((message) => updates(message as HasPlanResponse)) as HasPlanResponse;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  HasPlanResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  HasPlanResponse copyWith(void Function(HasPlanResponse) updates) =>
+      super.copyWith((message) => updates(message as HasPlanResponse))
+          as HasPlanResponse;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use HasPlanResponse() / HasPlanResponse.new instead')
   static HasPlanResponse create() => HasPlanResponse._();
-  HasPlanResponse createEmptyInstance() => create();
-  static $pb.PbList<HasPlanResponse> createRepeated() => $pb.PbList<HasPlanResponse>();
+  static $pb.GeneratedMessage $_createMessage() => HasPlanResponse._();
+  @$core.override
+  HasPlanResponse createEmptyInstance() => HasPlanResponse._();
   @$core.pragma('dart2js:noInline')
-  static HasPlanResponse getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<HasPlanResponse>(create);
+  static HasPlanResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<HasPlanResponse>(
+          HasPlanResponse.$_createMessage);
   static HasPlanResponse? _defaultInstance;
 
   @$pb.TagNumber(4)
   $core.bool get has => $_getBF(0);
   @$pb.TagNumber(4)
-  set has($core.bool v) { $_setBool(0, v); }
+  set has($core.bool value) => $_setBool(0, value);
   @$pb.TagNumber(4)
   $core.bool hasHas() => $_has(0);
   @$pb.TagNumber(4)
-  void clearHas() => clearField(4);
+  void clearHas() => $_clearField(4);
 
   @$pb.TagNumber(7)
   $2.ServerAnswer get answer => $_getN(1);
   @$pb.TagNumber(7)
-  set answer($2.ServerAnswer v) { setField(7, v); }
+  set answer($2.ServerAnswer value) => $_setField(7, value);
   @$pb.TagNumber(7)
   $core.bool hasAnswer() => $_has(1);
   @$pb.TagNumber(7)
-  void clearAnswer() => clearField(7);
+  void clearAnswer() => $_clearField(7);
   @$pb.TagNumber(7)
   $2.ServerAnswer ensureAnswer() => $_ensure(1);
 }
@@ -499,63 +560,70 @@ class ConstructPlanRequest extends $pb.GeneratedMessage {
     $core.String? session,
     $3.PlanBase? plan,
   }) {
-    final $result = create();
-    if (session != null) {
-      $result.session = session;
-    }
-    if (plan != null) {
-      $result.plan = plan;
-    }
-    return $result;
+    final result = ConstructPlanRequest._();
+    if (session != null) result.session = session;
+    if (plan != null) result.plan = plan;
+    return result;
   }
-  ConstructPlanRequest._() : super();
-  factory ConstructPlanRequest.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory ConstructPlanRequest.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ConstructPlanRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  ConstructPlanRequest._();
+
+  factory ConstructPlanRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ConstructPlanRequest()..mergeFromBuffer(data, registry);
+  factory ConstructPlanRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ConstructPlanRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'ConstructPlanRequest',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: ConstructPlanRequest.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'session')
-    ..aOM<$3.PlanBase>(4, _omitFieldNames ? '' : 'plan', subBuilder: $3.PlanBase.create)
-    ..hasRequiredFields = false
-  ;
+    ..aOM<$3.PlanBase>(4, _omitFieldNames ? '' : 'plan',
+        subBuilder: $3.PlanBase.$_createMessage)
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  ConstructPlanRequest clone() => ConstructPlanRequest()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  ConstructPlanRequest copyWith(void Function(ConstructPlanRequest) updates) => super.copyWith((message) => updates(message as ConstructPlanRequest)) as ConstructPlanRequest;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ConstructPlanRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ConstructPlanRequest copyWith(void Function(ConstructPlanRequest) updates) =>
+      super.copyWith((message) => updates(message as ConstructPlanRequest))
+          as ConstructPlanRequest;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ConstructPlanRequest() / ConstructPlanRequest.new instead')
   static ConstructPlanRequest create() => ConstructPlanRequest._();
-  ConstructPlanRequest createEmptyInstance() => create();
-  static $pb.PbList<ConstructPlanRequest> createRepeated() => $pb.PbList<ConstructPlanRequest>();
+  static $pb.GeneratedMessage $_createMessage() => ConstructPlanRequest._();
+  @$core.override
+  ConstructPlanRequest createEmptyInstance() => ConstructPlanRequest._();
   @$core.pragma('dart2js:noInline')
-  static ConstructPlanRequest getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ConstructPlanRequest>(create);
+  static ConstructPlanRequest getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<ConstructPlanRequest>(
+          ConstructPlanRequest.$_createMessage);
   static ConstructPlanRequest? _defaultInstance;
 
   @$pb.TagNumber(3)
   $core.String get session => $_getSZ(0);
   @$pb.TagNumber(3)
-  set session($core.String v) { $_setString(0, v); }
+  set session($core.String value) => $_setString(0, value);
   @$pb.TagNumber(3)
   $core.bool hasSession() => $_has(0);
   @$pb.TagNumber(3)
-  void clearSession() => clearField(3);
+  void clearSession() => $_clearField(3);
 
   @$pb.TagNumber(4)
   $3.PlanBase get plan => $_getN(1);
   @$pb.TagNumber(4)
-  set plan($3.PlanBase v) { setField(4, v); }
+  set plan($3.PlanBase value) => $_setField(4, value);
   @$pb.TagNumber(4)
   $core.bool hasPlan() => $_has(1);
   @$pb.TagNumber(4)
-  void clearPlan() => clearField(4);
+  void clearPlan() => $_clearField(4);
   @$pb.TagNumber(4)
   $3.PlanBase ensurePlan() => $_ensure(1);
 }
@@ -565,63 +633,71 @@ class ConstructPlanResponse extends $pb.GeneratedMessage {
     $core.bool? constructed,
     $2.ServerAnswer? answer,
   }) {
-    final $result = create();
-    if (constructed != null) {
-      $result.constructed = constructed;
-    }
-    if (answer != null) {
-      $result.answer = answer;
-    }
-    return $result;
+    final result = ConstructPlanResponse._();
+    if (constructed != null) result.constructed = constructed;
+    if (answer != null) result.answer = answer;
+    return result;
   }
-  ConstructPlanResponse._() : super();
-  factory ConstructPlanResponse.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory ConstructPlanResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ConstructPlanResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  ConstructPlanResponse._();
+
+  factory ConstructPlanResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ConstructPlanResponse()..mergeFromBuffer(data, registry);
+  factory ConstructPlanResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ConstructPlanResponse()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'ConstructPlanResponse',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: ConstructPlanResponse.$_createMessage)
     ..aOB(4, _omitFieldNames ? '' : 'constructed')
-    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer', subBuilder: $2.ServerAnswer.create)
-    ..hasRequiredFields = false
-  ;
+    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer',
+        subBuilder: $2.ServerAnswer.$_createMessage)
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  ConstructPlanResponse clone() => ConstructPlanResponse()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  ConstructPlanResponse copyWith(void Function(ConstructPlanResponse) updates) => super.copyWith((message) => updates(message as ConstructPlanResponse)) as ConstructPlanResponse;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ConstructPlanResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ConstructPlanResponse copyWith(
+          void Function(ConstructPlanResponse) updates) =>
+      super.copyWith((message) => updates(message as ConstructPlanResponse))
+          as ConstructPlanResponse;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ConstructPlanResponse() / ConstructPlanResponse.new instead')
   static ConstructPlanResponse create() => ConstructPlanResponse._();
-  ConstructPlanResponse createEmptyInstance() => create();
-  static $pb.PbList<ConstructPlanResponse> createRepeated() => $pb.PbList<ConstructPlanResponse>();
+  static $pb.GeneratedMessage $_createMessage() => ConstructPlanResponse._();
+  @$core.override
+  ConstructPlanResponse createEmptyInstance() => ConstructPlanResponse._();
   @$core.pragma('dart2js:noInline')
-  static ConstructPlanResponse getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ConstructPlanResponse>(create);
+  static ConstructPlanResponse getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<ConstructPlanResponse>(
+          ConstructPlanResponse.$_createMessage);
   static ConstructPlanResponse? _defaultInstance;
 
   @$pb.TagNumber(4)
   $core.bool get constructed => $_getBF(0);
   @$pb.TagNumber(4)
-  set constructed($core.bool v) { $_setBool(0, v); }
+  set constructed($core.bool value) => $_setBool(0, value);
   @$pb.TagNumber(4)
   $core.bool hasConstructed() => $_has(0);
   @$pb.TagNumber(4)
-  void clearConstructed() => clearField(4);
+  void clearConstructed() => $_clearField(4);
 
   @$pb.TagNumber(7)
   $2.ServerAnswer get answer => $_getN(1);
   @$pb.TagNumber(7)
-  set answer($2.ServerAnswer v) { setField(7, v); }
+  set answer($2.ServerAnswer value) => $_setField(7, value);
   @$pb.TagNumber(7)
   $core.bool hasAnswer() => $_has(1);
   @$pb.TagNumber(7)
-  void clearAnswer() => clearField(7);
+  void clearAnswer() => $_clearField(7);
   @$pb.TagNumber(7)
   $2.ServerAnswer ensureAnswer() => $_ensure(1);
 }
@@ -631,63 +707,68 @@ class FetchPlanRequest extends $pb.GeneratedMessage {
     $core.String? session,
     $core.String? planId,
   }) {
-    final $result = create();
-    if (session != null) {
-      $result.session = session;
-    }
-    if (planId != null) {
-      $result.planId = planId;
-    }
-    return $result;
+    final result = FetchPlanRequest._();
+    if (session != null) result.session = session;
+    if (planId != null) result.planId = planId;
+    return result;
   }
-  FetchPlanRequest._() : super();
-  factory FetchPlanRequest.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory FetchPlanRequest.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'FetchPlanRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  FetchPlanRequest._();
+
+  factory FetchPlanRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      FetchPlanRequest()..mergeFromBuffer(data, registry);
+  factory FetchPlanRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      FetchPlanRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'FetchPlanRequest',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: FetchPlanRequest.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'session')
     ..aOS(4, _omitFieldNames ? '' : 'planId')
-    ..hasRequiredFields = false
-  ;
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  FetchPlanRequest clone() => FetchPlanRequest()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  FetchPlanRequest copyWith(void Function(FetchPlanRequest) updates) => super.copyWith((message) => updates(message as FetchPlanRequest)) as FetchPlanRequest;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  FetchPlanRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  FetchPlanRequest copyWith(void Function(FetchPlanRequest) updates) =>
+      super.copyWith((message) => updates(message as FetchPlanRequest))
+          as FetchPlanRequest;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use FetchPlanRequest() / FetchPlanRequest.new instead')
   static FetchPlanRequest create() => FetchPlanRequest._();
-  FetchPlanRequest createEmptyInstance() => create();
-  static $pb.PbList<FetchPlanRequest> createRepeated() => $pb.PbList<FetchPlanRequest>();
+  static $pb.GeneratedMessage $_createMessage() => FetchPlanRequest._();
+  @$core.override
+  FetchPlanRequest createEmptyInstance() => FetchPlanRequest._();
   @$core.pragma('dart2js:noInline')
-  static FetchPlanRequest getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<FetchPlanRequest>(create);
+  static FetchPlanRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<FetchPlanRequest>(
+          FetchPlanRequest.$_createMessage);
   static FetchPlanRequest? _defaultInstance;
 
   @$pb.TagNumber(3)
   $core.String get session => $_getSZ(0);
   @$pb.TagNumber(3)
-  set session($core.String v) { $_setString(0, v); }
+  set session($core.String value) => $_setString(0, value);
   @$pb.TagNumber(3)
   $core.bool hasSession() => $_has(0);
   @$pb.TagNumber(3)
-  void clearSession() => clearField(3);
+  void clearSession() => $_clearField(3);
 
   @$pb.TagNumber(4)
   $core.String get planId => $_getSZ(1);
   @$pb.TagNumber(4)
-  set planId($core.String v) { $_setString(1, v); }
+  set planId($core.String value) => $_setString(1, value);
   @$pb.TagNumber(4)
   $core.bool hasPlanId() => $_has(1);
   @$pb.TagNumber(4)
-  void clearPlanId() => clearField(4);
+  void clearPlanId() => $_clearField(4);
 }
 
 class FetchPlanResponse extends $pb.GeneratedMessage {
@@ -695,65 +776,72 @@ class FetchPlanResponse extends $pb.GeneratedMessage {
     $3.PlanBase? plan,
     $2.ServerAnswer? answer,
   }) {
-    final $result = create();
-    if (plan != null) {
-      $result.plan = plan;
-    }
-    if (answer != null) {
-      $result.answer = answer;
-    }
-    return $result;
+    final result = FetchPlanResponse._();
+    if (plan != null) result.plan = plan;
+    if (answer != null) result.answer = answer;
+    return result;
   }
-  FetchPlanResponse._() : super();
-  factory FetchPlanResponse.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory FetchPlanResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'FetchPlanResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
-    ..aOM<$3.PlanBase>(4, _omitFieldNames ? '' : 'plan', subBuilder: $3.PlanBase.create)
-    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer', subBuilder: $2.ServerAnswer.create)
-    ..hasRequiredFields = false
-  ;
+  FetchPlanResponse._();
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  FetchPlanResponse clone() => FetchPlanResponse()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  FetchPlanResponse copyWith(void Function(FetchPlanResponse) updates) => super.copyWith((message) => updates(message as FetchPlanResponse)) as FetchPlanResponse;
+  factory FetchPlanResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      FetchPlanResponse()..mergeFromBuffer(data, registry);
+  factory FetchPlanResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      FetchPlanResponse()..mergeFromJson(json, registry);
 
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'FetchPlanResponse',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: FetchPlanResponse.$_createMessage)
+    ..aOM<$3.PlanBase>(4, _omitFieldNames ? '' : 'plan',
+        subBuilder: $3.PlanBase.$_createMessage)
+    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer',
+        subBuilder: $2.ServerAnswer.$_createMessage)
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  FetchPlanResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  FetchPlanResponse copyWith(void Function(FetchPlanResponse) updates) =>
+      super.copyWith((message) => updates(message as FetchPlanResponse))
+          as FetchPlanResponse;
+
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use FetchPlanResponse() / FetchPlanResponse.new instead')
   static FetchPlanResponse create() => FetchPlanResponse._();
-  FetchPlanResponse createEmptyInstance() => create();
-  static $pb.PbList<FetchPlanResponse> createRepeated() => $pb.PbList<FetchPlanResponse>();
+  static $pb.GeneratedMessage $_createMessage() => FetchPlanResponse._();
+  @$core.override
+  FetchPlanResponse createEmptyInstance() => FetchPlanResponse._();
   @$core.pragma('dart2js:noInline')
-  static FetchPlanResponse getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<FetchPlanResponse>(create);
+  static FetchPlanResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<FetchPlanResponse>(
+          FetchPlanResponse.$_createMessage);
   static FetchPlanResponse? _defaultInstance;
 
   @$pb.TagNumber(4)
   $3.PlanBase get plan => $_getN(0);
   @$pb.TagNumber(4)
-  set plan($3.PlanBase v) { setField(4, v); }
+  set plan($3.PlanBase value) => $_setField(4, value);
   @$pb.TagNumber(4)
   $core.bool hasPlan() => $_has(0);
   @$pb.TagNumber(4)
-  void clearPlan() => clearField(4);
+  void clearPlan() => $_clearField(4);
   @$pb.TagNumber(4)
   $3.PlanBase ensurePlan() => $_ensure(0);
 
   @$pb.TagNumber(7)
   $2.ServerAnswer get answer => $_getN(1);
   @$pb.TagNumber(7)
-  set answer($2.ServerAnswer v) { setField(7, v); }
+  set answer($2.ServerAnswer value) => $_setField(7, value);
   @$pb.TagNumber(7)
   $core.bool hasAnswer() => $_has(1);
   @$pb.TagNumber(7)
-  void clearAnswer() => clearField(7);
+  void clearAnswer() => $_clearField(7);
   @$pb.TagNumber(7)
   $2.ServerAnswer ensureAnswer() => $_ensure(1);
 }
@@ -762,50 +850,58 @@ class FetchPlanIdsRequest extends $pb.GeneratedMessage {
   factory FetchPlanIdsRequest({
     $core.String? session,
   }) {
-    final $result = create();
-    if (session != null) {
-      $result.session = session;
-    }
-    return $result;
+    final result = FetchPlanIdsRequest._();
+    if (session != null) result.session = session;
+    return result;
   }
-  FetchPlanIdsRequest._() : super();
-  factory FetchPlanIdsRequest.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory FetchPlanIdsRequest.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'FetchPlanIdsRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  FetchPlanIdsRequest._();
+
+  factory FetchPlanIdsRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      FetchPlanIdsRequest()..mergeFromBuffer(data, registry);
+  factory FetchPlanIdsRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      FetchPlanIdsRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'FetchPlanIdsRequest',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: FetchPlanIdsRequest.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'session')
-    ..hasRequiredFields = false
-  ;
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  FetchPlanIdsRequest clone() => FetchPlanIdsRequest()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  FetchPlanIdsRequest copyWith(void Function(FetchPlanIdsRequest) updates) => super.copyWith((message) => updates(message as FetchPlanIdsRequest)) as FetchPlanIdsRequest;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  FetchPlanIdsRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  FetchPlanIdsRequest copyWith(void Function(FetchPlanIdsRequest) updates) =>
+      super.copyWith((message) => updates(message as FetchPlanIdsRequest))
+          as FetchPlanIdsRequest;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use FetchPlanIdsRequest() / FetchPlanIdsRequest.new instead')
   static FetchPlanIdsRequest create() => FetchPlanIdsRequest._();
-  FetchPlanIdsRequest createEmptyInstance() => create();
-  static $pb.PbList<FetchPlanIdsRequest> createRepeated() => $pb.PbList<FetchPlanIdsRequest>();
+  static $pb.GeneratedMessage $_createMessage() => FetchPlanIdsRequest._();
+  @$core.override
+  FetchPlanIdsRequest createEmptyInstance() => FetchPlanIdsRequest._();
   @$core.pragma('dart2js:noInline')
-  static FetchPlanIdsRequest getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<FetchPlanIdsRequest>(create);
+  static FetchPlanIdsRequest getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<FetchPlanIdsRequest>(
+          FetchPlanIdsRequest.$_createMessage);
   static FetchPlanIdsRequest? _defaultInstance;
 
   @$pb.TagNumber(3)
   $core.String get session => $_getSZ(0);
   @$pb.TagNumber(3)
-  set session($core.String v) { $_setString(0, v); }
+  set session($core.String value) => $_setString(0, value);
   @$pb.TagNumber(3)
   $core.bool hasSession() => $_has(0);
   @$pb.TagNumber(3)
-  void clearSession() => clearField(3);
+  void clearSession() => $_clearField(3);
 }
 
 class FetchPlanIdsResponse extends $pb.GeneratedMessage {
@@ -813,57 +909,64 @@ class FetchPlanIdsResponse extends $pb.GeneratedMessage {
     $core.Iterable<$core.String>? planIds,
     $2.ServerAnswer? answer,
   }) {
-    final $result = create();
-    if (planIds != null) {
-      $result.planIds.addAll(planIds);
-    }
-    if (answer != null) {
-      $result.answer = answer;
-    }
-    return $result;
+    final result = FetchPlanIdsResponse._();
+    if (planIds != null) result.planIds.addAll(planIds);
+    if (answer != null) result.answer = answer;
+    return result;
   }
-  FetchPlanIdsResponse._() : super();
-  factory FetchPlanIdsResponse.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory FetchPlanIdsResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'FetchPlanIdsResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  FetchPlanIdsResponse._();
+
+  factory FetchPlanIdsResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      FetchPlanIdsResponse()..mergeFromBuffer(data, registry);
+  factory FetchPlanIdsResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      FetchPlanIdsResponse()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'FetchPlanIdsResponse',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: FetchPlanIdsResponse.$_createMessage)
     ..pPS(1, _omitFieldNames ? '' : 'planIds', protoName: 'planIds')
-    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer', subBuilder: $2.ServerAnswer.create)
-    ..hasRequiredFields = false
-  ;
+    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer',
+        subBuilder: $2.ServerAnswer.$_createMessage)
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  FetchPlanIdsResponse clone() => FetchPlanIdsResponse()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  FetchPlanIdsResponse copyWith(void Function(FetchPlanIdsResponse) updates) => super.copyWith((message) => updates(message as FetchPlanIdsResponse)) as FetchPlanIdsResponse;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  FetchPlanIdsResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  FetchPlanIdsResponse copyWith(void Function(FetchPlanIdsResponse) updates) =>
+      super.copyWith((message) => updates(message as FetchPlanIdsResponse))
+          as FetchPlanIdsResponse;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FetchPlanIdsResponse() / FetchPlanIdsResponse.new instead')
   static FetchPlanIdsResponse create() => FetchPlanIdsResponse._();
-  FetchPlanIdsResponse createEmptyInstance() => create();
-  static $pb.PbList<FetchPlanIdsResponse> createRepeated() => $pb.PbList<FetchPlanIdsResponse>();
+  static $pb.GeneratedMessage $_createMessage() => FetchPlanIdsResponse._();
+  @$core.override
+  FetchPlanIdsResponse createEmptyInstance() => FetchPlanIdsResponse._();
   @$core.pragma('dart2js:noInline')
-  static FetchPlanIdsResponse getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<FetchPlanIdsResponse>(create);
+  static FetchPlanIdsResponse getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<FetchPlanIdsResponse>(
+          FetchPlanIdsResponse.$_createMessage);
   static FetchPlanIdsResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
-  $core.List<$core.String> get planIds => $_getList(0);
+  $pb.PbList<$core.String> get planIds => $_getList(0);
 
   @$pb.TagNumber(7)
   $2.ServerAnswer get answer => $_getN(1);
   @$pb.TagNumber(7)
-  set answer($2.ServerAnswer v) { setField(7, v); }
+  set answer($2.ServerAnswer value) => $_setField(7, value);
   @$pb.TagNumber(7)
   $core.bool hasAnswer() => $_has(1);
   @$pb.TagNumber(7)
-  void clearAnswer() => clearField(7);
+  void clearAnswer() => $_clearField(7);
   @$pb.TagNumber(7)
   $2.ServerAnswer ensureAnswer() => $_ensure(1);
 }
@@ -873,113 +976,130 @@ class SetCurrentPlanRequest extends $pb.GeneratedMessage {
     $core.String? session,
     $core.String? planId,
   }) {
-    final $result = create();
-    if (session != null) {
-      $result.session = session;
-    }
-    if (planId != null) {
-      $result.planId = planId;
-    }
-    return $result;
+    final result = SetCurrentPlanRequest._();
+    if (session != null) result.session = session;
+    if (planId != null) result.planId = planId;
+    return result;
   }
-  SetCurrentPlanRequest._() : super();
-  factory SetCurrentPlanRequest.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory SetCurrentPlanRequest.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'SetCurrentPlanRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  SetCurrentPlanRequest._();
+
+  factory SetCurrentPlanRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      SetCurrentPlanRequest()..mergeFromBuffer(data, registry);
+  factory SetCurrentPlanRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      SetCurrentPlanRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'SetCurrentPlanRequest',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: SetCurrentPlanRequest.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'session')
     ..aOS(4, _omitFieldNames ? '' : 'planId')
-    ..hasRequiredFields = false
-  ;
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  SetCurrentPlanRequest clone() => SetCurrentPlanRequest()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  SetCurrentPlanRequest copyWith(void Function(SetCurrentPlanRequest) updates) => super.copyWith((message) => updates(message as SetCurrentPlanRequest)) as SetCurrentPlanRequest;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  SetCurrentPlanRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  SetCurrentPlanRequest copyWith(
+          void Function(SetCurrentPlanRequest) updates) =>
+      super.copyWith((message) => updates(message as SetCurrentPlanRequest))
+          as SetCurrentPlanRequest;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SetCurrentPlanRequest() / SetCurrentPlanRequest.new instead')
   static SetCurrentPlanRequest create() => SetCurrentPlanRequest._();
-  SetCurrentPlanRequest createEmptyInstance() => create();
-  static $pb.PbList<SetCurrentPlanRequest> createRepeated() => $pb.PbList<SetCurrentPlanRequest>();
+  static $pb.GeneratedMessage $_createMessage() => SetCurrentPlanRequest._();
+  @$core.override
+  SetCurrentPlanRequest createEmptyInstance() => SetCurrentPlanRequest._();
   @$core.pragma('dart2js:noInline')
-  static SetCurrentPlanRequest getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<SetCurrentPlanRequest>(create);
+  static SetCurrentPlanRequest getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<SetCurrentPlanRequest>(
+          SetCurrentPlanRequest.$_createMessage);
   static SetCurrentPlanRequest? _defaultInstance;
 
   @$pb.TagNumber(3)
   $core.String get session => $_getSZ(0);
   @$pb.TagNumber(3)
-  set session($core.String v) { $_setString(0, v); }
+  set session($core.String value) => $_setString(0, value);
   @$pb.TagNumber(3)
   $core.bool hasSession() => $_has(0);
   @$pb.TagNumber(3)
-  void clearSession() => clearField(3);
+  void clearSession() => $_clearField(3);
 
   @$pb.TagNumber(4)
   $core.String get planId => $_getSZ(1);
   @$pb.TagNumber(4)
-  set planId($core.String v) { $_setString(1, v); }
+  set planId($core.String value) => $_setString(1, value);
   @$pb.TagNumber(4)
   $core.bool hasPlanId() => $_has(1);
   @$pb.TagNumber(4)
-  void clearPlanId() => clearField(4);
+  void clearPlanId() => $_clearField(4);
 }
 
 class SetCurrentPlanResponse extends $pb.GeneratedMessage {
   factory SetCurrentPlanResponse({
     $2.ServerAnswer? answer,
   }) {
-    final $result = create();
-    if (answer != null) {
-      $result.answer = answer;
-    }
-    return $result;
+    final result = SetCurrentPlanResponse._();
+    if (answer != null) result.answer = answer;
+    return result;
   }
-  SetCurrentPlanResponse._() : super();
-  factory SetCurrentPlanResponse.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory SetCurrentPlanResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'SetCurrentPlanResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
-    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer', subBuilder: $2.ServerAnswer.create)
-    ..hasRequiredFields = false
-  ;
+  SetCurrentPlanResponse._();
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  SetCurrentPlanResponse clone() => SetCurrentPlanResponse()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  SetCurrentPlanResponse copyWith(void Function(SetCurrentPlanResponse) updates) => super.copyWith((message) => updates(message as SetCurrentPlanResponse)) as SetCurrentPlanResponse;
+  factory SetCurrentPlanResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      SetCurrentPlanResponse()..mergeFromBuffer(data, registry);
+  factory SetCurrentPlanResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      SetCurrentPlanResponse()..mergeFromJson(json, registry);
 
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'SetCurrentPlanResponse',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: SetCurrentPlanResponse.$_createMessage)
+    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer',
+        subBuilder: $2.ServerAnswer.$_createMessage)
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  SetCurrentPlanResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  SetCurrentPlanResponse copyWith(
+          void Function(SetCurrentPlanResponse) updates) =>
+      super.copyWith((message) => updates(message as SetCurrentPlanResponse))
+          as SetCurrentPlanResponse;
+
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SetCurrentPlanResponse() / SetCurrentPlanResponse.new instead')
   static SetCurrentPlanResponse create() => SetCurrentPlanResponse._();
-  SetCurrentPlanResponse createEmptyInstance() => create();
-  static $pb.PbList<SetCurrentPlanResponse> createRepeated() => $pb.PbList<SetCurrentPlanResponse>();
+  static $pb.GeneratedMessage $_createMessage() => SetCurrentPlanResponse._();
+  @$core.override
+  SetCurrentPlanResponse createEmptyInstance() => SetCurrentPlanResponse._();
   @$core.pragma('dart2js:noInline')
-  static SetCurrentPlanResponse getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<SetCurrentPlanResponse>(create);
+  static SetCurrentPlanResponse getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<SetCurrentPlanResponse>(
+          SetCurrentPlanResponse.$_createMessage);
   static SetCurrentPlanResponse? _defaultInstance;
 
   @$pb.TagNumber(7)
   $2.ServerAnswer get answer => $_getN(0);
   @$pb.TagNumber(7)
-  set answer($2.ServerAnswer v) { setField(7, v); }
+  set answer($2.ServerAnswer value) => $_setField(7, value);
   @$pb.TagNumber(7)
   $core.bool hasAnswer() => $_has(0);
   @$pb.TagNumber(7)
-  void clearAnswer() => clearField(7);
+  void clearAnswer() => $_clearField(7);
   @$pb.TagNumber(7)
   $2.ServerAnswer ensureAnswer() => $_ensure(0);
 }
@@ -989,63 +1109,69 @@ class ActBaseRequest extends $pb.GeneratedMessage {
     $core.String? session,
     $4.ActBase? act,
   }) {
-    final $result = create();
-    if (session != null) {
-      $result.session = session;
-    }
-    if (act != null) {
-      $result.act = act;
-    }
-    return $result;
+    final result = ActBaseRequest._();
+    if (session != null) result.session = session;
+    if (act != null) result.act = act;
+    return result;
   }
-  ActBaseRequest._() : super();
-  factory ActBaseRequest.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory ActBaseRequest.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ActBaseRequest', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
+  ActBaseRequest._();
+
+  factory ActBaseRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ActBaseRequest()..mergeFromBuffer(data, registry);
+  factory ActBaseRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ActBaseRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'ActBaseRequest',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: ActBaseRequest.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'session')
-    ..aOM<$4.ActBase>(6, _omitFieldNames ? '' : 'act', subBuilder: $4.ActBase.create)
-    ..hasRequiredFields = false
-  ;
+    ..aOM<$4.ActBase>(6, _omitFieldNames ? '' : 'act',
+        subBuilder: $4.ActBase.$_createMessage)
+    ..hasRequiredFields = false;
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  ActBaseRequest clone() => ActBaseRequest()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  ActBaseRequest copyWith(void Function(ActBaseRequest) updates) => super.copyWith((message) => updates(message as ActBaseRequest)) as ActBaseRequest;
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ActBaseRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ActBaseRequest copyWith(void Function(ActBaseRequest) updates) =>
+      super.copyWith((message) => updates(message as ActBaseRequest))
+          as ActBaseRequest;
 
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ActBaseRequest() / ActBaseRequest.new instead')
   static ActBaseRequest create() => ActBaseRequest._();
-  ActBaseRequest createEmptyInstance() => create();
-  static $pb.PbList<ActBaseRequest> createRepeated() => $pb.PbList<ActBaseRequest>();
+  static $pb.GeneratedMessage $_createMessage() => ActBaseRequest._();
+  @$core.override
+  ActBaseRequest createEmptyInstance() => ActBaseRequest._();
   @$core.pragma('dart2js:noInline')
-  static ActBaseRequest getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ActBaseRequest>(create);
+  static ActBaseRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ActBaseRequest>(
+          ActBaseRequest.$_createMessage);
   static ActBaseRequest? _defaultInstance;
 
   @$pb.TagNumber(3)
   $core.String get session => $_getSZ(0);
   @$pb.TagNumber(3)
-  set session($core.String v) { $_setString(0, v); }
+  set session($core.String value) => $_setString(0, value);
   @$pb.TagNumber(3)
   $core.bool hasSession() => $_has(0);
   @$pb.TagNumber(3)
-  void clearSession() => clearField(3);
+  void clearSession() => $_clearField(3);
 
   @$pb.TagNumber(6)
   $4.ActBase get act => $_getN(1);
   @$pb.TagNumber(6)
-  set act($4.ActBase v) { setField(6, v); }
+  set act($4.ActBase value) => $_setField(6, value);
   @$pb.TagNumber(6)
   $core.bool hasAct() => $_has(1);
   @$pb.TagNumber(6)
-  void clearAct() => clearField(6);
+  void clearAct() => $_clearField(6);
   @$pb.TagNumber(6)
   $4.ActBase ensureAct() => $_ensure(1);
 }
@@ -1055,69 +1181,77 @@ class ActBaseResponse extends $pb.GeneratedMessage {
     $4.ActBase? act,
     $2.ServerAnswer? answer,
   }) {
-    final $result = create();
-    if (act != null) {
-      $result.act = act;
-    }
-    if (answer != null) {
-      $result.answer = answer;
-    }
-    return $result;
+    final result = ActBaseResponse._();
+    if (act != null) result.act = act;
+    if (answer != null) result.answer = answer;
+    return result;
   }
-  ActBaseResponse._() : super();
-  factory ActBaseResponse.fromBuffer($core.List<$core.int> i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromBuffer(i, r);
-  factory ActBaseResponse.fromJson($core.String i, [$pb.ExtensionRegistry r = $pb.ExtensionRegistry.EMPTY]) => create()..mergeFromJson(i, r);
 
-  static final $pb.BuilderInfo _i = $pb.BuilderInfo(_omitMessageNames ? '' : 'ActBaseResponse', package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'), createEmptyInstance: create)
-    ..aOM<$4.ActBase>(6, _omitFieldNames ? '' : 'act', subBuilder: $4.ActBase.create)
-    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer', subBuilder: $2.ServerAnswer.create)
-    ..hasRequiredFields = false
-  ;
+  ActBaseResponse._();
 
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.deepCopy] instead. '
-  'Will be removed in next major version')
-  ActBaseResponse clone() => ActBaseResponse()..mergeFromMessage(this);
-  @$core.Deprecated(
-  'Using this can add significant overhead to your binary. '
-  'Use [GeneratedMessageGenericExtensions.rebuild] instead. '
-  'Will be removed in next major version')
-  ActBaseResponse copyWith(void Function(ActBaseResponse) updates) => super.copyWith((message) => updates(message as ActBaseResponse)) as ActBaseResponse;
+  factory ActBaseResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ActBaseResponse()..mergeFromBuffer(data, registry);
+  factory ActBaseResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      ActBaseResponse()..mergeFromJson(json, registry);
 
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'ActBaseResponse',
+      package: const $pb.PackageName(_omitMessageNames ? '' : 'vw.maia'),
+      createEmptyInstance: ActBaseResponse.$_createMessage)
+    ..aOM<$4.ActBase>(6, _omitFieldNames ? '' : 'act',
+        subBuilder: $4.ActBase.$_createMessage)
+    ..aOM<$2.ServerAnswer>(7, _omitFieldNames ? '' : 'answer',
+        subBuilder: $2.ServerAnswer.$_createMessage)
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ActBaseResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  ActBaseResponse copyWith(void Function(ActBaseResponse) updates) =>
+      super.copyWith((message) => updates(message as ActBaseResponse))
+          as ActBaseResponse;
+
+  @$core.override
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ActBaseResponse() / ActBaseResponse.new instead')
   static ActBaseResponse create() => ActBaseResponse._();
-  ActBaseResponse createEmptyInstance() => create();
-  static $pb.PbList<ActBaseResponse> createRepeated() => $pb.PbList<ActBaseResponse>();
+  static $pb.GeneratedMessage $_createMessage() => ActBaseResponse._();
+  @$core.override
+  ActBaseResponse createEmptyInstance() => ActBaseResponse._();
   @$core.pragma('dart2js:noInline')
-  static ActBaseResponse getDefault() => _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ActBaseResponse>(create);
+  static ActBaseResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ActBaseResponse>(
+          ActBaseResponse.$_createMessage);
   static ActBaseResponse? _defaultInstance;
 
   @$pb.TagNumber(6)
   $4.ActBase get act => $_getN(0);
   @$pb.TagNumber(6)
-  set act($4.ActBase v) { setField(6, v); }
+  set act($4.ActBase value) => $_setField(6, value);
   @$pb.TagNumber(6)
   $core.bool hasAct() => $_has(0);
   @$pb.TagNumber(6)
-  void clearAct() => clearField(6);
+  void clearAct() => $_clearField(6);
   @$pb.TagNumber(6)
   $4.ActBase ensureAct() => $_ensure(0);
 
   @$pb.TagNumber(7)
   $2.ServerAnswer get answer => $_getN(1);
   @$pb.TagNumber(7)
-  set answer($2.ServerAnswer v) { setField(7, v); }
+  set answer($2.ServerAnswer value) => $_setField(7, value);
   @$pb.TagNumber(7)
   $core.bool hasAnswer() => $_has(1);
   @$pb.TagNumber(7)
-  void clearAnswer() => clearField(7);
+  void clearAnswer() => $_clearField(7);
   @$pb.TagNumber(7)
   $2.ServerAnswer ensureAnswer() => $_ensure(1);
 }
 
-
-const _omitFieldNames = $core.bool.fromEnvironment('protobuf.omit_field_names');
-const _omitMessageNames = $core.bool.fromEnvironment('protobuf.omit_message_names');
+const $core.bool _omitFieldNames =
+    $core.bool.fromEnvironment('protobuf.omit_field_names');
+const $core.bool _omitMessageNames =
+    $core.bool.fromEnvironment('protobuf.omit_message_names');

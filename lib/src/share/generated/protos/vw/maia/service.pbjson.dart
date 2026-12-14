@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: vw/maia/service.proto
-//
-// @dart = 2.12
+// Generated from vw/maia/service.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -19,7 +21,14 @@ const ClaimSessionRequest$json = {
   '2': [
     {'1': 'fixed_session', '3': 6, '4': 1, '5': 8, '10': 'fixedSession'},
     {'1': 'uid_device', '3': 4, '4': 1, '5': 9, '10': 'uidDevice'},
-    {'1': 'options', '3': 5, '4': 1, '5': 11, '6': '.vw.maia.ServerOptionsBase', '10': 'options'},
+    {
+      '1': 'options',
+      '3': 5,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.maia.ServerOptionsBase',
+      '10': 'options'
+    },
   ],
 };
 
@@ -65,8 +74,9 @@ const ApproveSessionResponse$json = {
 };
 
 /// Descriptor for `ApproveSessionResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List approveSessionResponseDescriptor = $convert.base64Decode(
-    'ChZBcHByb3ZlU2Vzc2lvblJlc3BvbnNlEhoKCGFwcHJvdmVkGAEgASgIUghhcHByb3ZlZA==');
+final $typed_data.Uint8List approveSessionResponseDescriptor =
+    $convert.base64Decode(
+        'ChZBcHByb3ZlU2Vzc2lvblJlc3BvbnNlEhoKCGFwcHJvdmVkGAEgASgIUghhcHByb3ZlZA==');
 
 @$core.Deprecated('Use getAboutServerRequestDescriptor instead')
 const GetAboutServerRequest$json = {
@@ -77,8 +87,9 @@ const GetAboutServerRequest$json = {
 };
 
 /// Descriptor for `GetAboutServerRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List getAboutServerRequestDescriptor = $convert.base64Decode(
-    'ChVHZXRBYm91dFNlcnZlclJlcXVlc3QSGAoHc2Vzc2lvbhgDIAEoCVIHc2Vzc2lvbg==');
+final $typed_data.Uint8List getAboutServerRequestDescriptor =
+    $convert.base64Decode(
+        'ChVHZXRBYm91dFNlcnZlclJlcXVlc3QSGAoHc2Vzc2lvbhgDIAEoCVIHc2Vzc2lvbg==');
 
 @$core.Deprecated('Use getAboutServerResponseDescriptor instead')
 const GetAboutServerResponse$json = {
@@ -89,8 +100,9 @@ const GetAboutServerResponse$json = {
 };
 
 /// Descriptor for `GetAboutServerResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List getAboutServerResponseDescriptor = $convert.base64Decode(
-    'ChZHZXRBYm91dFNlcnZlclJlc3BvbnNlEhIKBG5hbWUYASABKAlSBG5hbWU=');
+final $typed_data.Uint8List getAboutServerResponseDescriptor =
+    $convert.base64Decode(
+        'ChZHZXRBYm91dFNlcnZlclJlc3BvbnNlEhIKBG5hbWUYASABKAlSBG5hbWU=');
 
 @$core.Deprecated('Use hasPlanRequestDescriptor instead')
 const HasPlanRequest$json = {
@@ -111,7 +123,14 @@ const HasPlanResponse$json = {
   '1': 'HasPlanResponse',
   '2': [
     {'1': 'has', '3': 4, '4': 1, '5': 8, '10': 'has'},
-    {'1': 'answer', '3': 7, '4': 1, '5': 11, '6': '.vw.share.ServerAnswer', '10': 'answer'},
+    {
+      '1': 'answer',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.share.ServerAnswer',
+      '10': 'answer'
+    },
   ],
 };
 
@@ -125,7 +144,14 @@ const ConstructPlanRequest$json = {
   '1': 'ConstructPlanRequest',
   '2': [
     {'1': 'session', '3': 3, '4': 1, '5': 9, '10': 'session'},
-    {'1': 'plan', '3': 4, '4': 1, '5': 11, '6': '.vw.share.PlanBase', '10': 'plan'},
+    {
+      '1': 'plan',
+      '3': 4,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.share.PlanBase',
+      '10': 'plan'
+    },
   ],
 };
 
@@ -139,7 +165,14 @@ const ConstructPlanResponse$json = {
   '1': 'ConstructPlanResponse',
   '2': [
     {'1': 'constructed', '3': 4, '4': 1, '5': 8, '10': 'constructed'},
-    {'1': 'answer', '3': 7, '4': 1, '5': 11, '6': '.vw.share.ServerAnswer', '10': 'answer'},
+    {
+      '1': 'answer',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.share.ServerAnswer',
+      '10': 'answer'
+    },
   ],
 };
 
@@ -166,8 +199,22 @@ final $typed_data.Uint8List fetchPlanRequestDescriptor = $convert.base64Decode(
 const FetchPlanResponse$json = {
   '1': 'FetchPlanResponse',
   '2': [
-    {'1': 'plan', '3': 4, '4': 1, '5': 11, '6': '.vw.share.PlanBase', '10': 'plan'},
-    {'1': 'answer', '3': 7, '4': 1, '5': 11, '6': '.vw.share.ServerAnswer', '10': 'answer'},
+    {
+      '1': 'plan',
+      '3': 4,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.share.PlanBase',
+      '10': 'plan'
+    },
+    {
+      '1': 'answer',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.share.ServerAnswer',
+      '10': 'answer'
+    },
   ],
 };
 
@@ -185,15 +232,23 @@ const FetchPlanIdsRequest$json = {
 };
 
 /// Descriptor for `FetchPlanIdsRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List fetchPlanIdsRequestDescriptor = $convert.base64Decode(
-    'ChNGZXRjaFBsYW5JZHNSZXF1ZXN0EhgKB3Nlc3Npb24YAyABKAlSB3Nlc3Npb24=');
+final $typed_data.Uint8List fetchPlanIdsRequestDescriptor =
+    $convert.base64Decode(
+        'ChNGZXRjaFBsYW5JZHNSZXF1ZXN0EhgKB3Nlc3Npb24YAyABKAlSB3Nlc3Npb24=');
 
 @$core.Deprecated('Use fetchPlanIdsResponseDescriptor instead')
 const FetchPlanIdsResponse$json = {
   '1': 'FetchPlanIdsResponse',
   '2': [
     {'1': 'planIds', '3': 1, '4': 3, '5': 9, '10': 'planIds'},
-    {'1': 'answer', '3': 7, '4': 1, '5': 11, '6': '.vw.share.ServerAnswer', '10': 'answer'},
+    {
+      '1': 'answer',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.share.ServerAnswer',
+      '10': 'answer'
+    },
   ],
 };
 
@@ -220,21 +275,36 @@ final $typed_data.Uint8List setCurrentPlanRequestDescriptor = $convert.base64Dec
 const SetCurrentPlanResponse$json = {
   '1': 'SetCurrentPlanResponse',
   '2': [
-    {'1': 'answer', '3': 7, '4': 1, '5': 11, '6': '.vw.share.ServerAnswer', '10': 'answer'},
+    {
+      '1': 'answer',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.share.ServerAnswer',
+      '10': 'answer'
+    },
   ],
 };
 
 /// Descriptor for `SetCurrentPlanResponse`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List setCurrentPlanResponseDescriptor = $convert.base64Decode(
-    'ChZTZXRDdXJyZW50UGxhblJlc3BvbnNlEi4KBmFuc3dlchgHIAEoCzIWLnZ3LnNoYXJlLlNlcn'
-    'ZlckFuc3dlclIGYW5zd2Vy');
+final $typed_data.Uint8List setCurrentPlanResponseDescriptor =
+    $convert.base64Decode(
+        'ChZTZXRDdXJyZW50UGxhblJlc3BvbnNlEi4KBmFuc3dlchgHIAEoCzIWLnZ3LnNoYXJlLlNlcn'
+        'ZlckFuc3dlclIGYW5zd2Vy');
 
 @$core.Deprecated('Use actBaseRequestDescriptor instead')
 const ActBaseRequest$json = {
   '1': 'ActBaseRequest',
   '2': [
     {'1': 'session', '3': 3, '4': 1, '5': 9, '10': 'session'},
-    {'1': 'act', '3': 6, '4': 1, '5': 11, '6': '.vw.share.ActBase', '10': 'act'},
+    {
+      '1': 'act',
+      '3': 6,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.share.ActBase',
+      '10': 'act'
+    },
   ],
 };
 
@@ -247,8 +317,22 @@ final $typed_data.Uint8List actBaseRequestDescriptor = $convert.base64Decode(
 const ActBaseResponse$json = {
   '1': 'ActBaseResponse',
   '2': [
-    {'1': 'act', '3': 6, '4': 1, '5': 11, '6': '.vw.share.ActBase', '10': 'act'},
-    {'1': 'answer', '3': 7, '4': 1, '5': 11, '6': '.vw.share.ServerAnswer', '10': 'answer'},
+    {
+      '1': 'act',
+      '3': 6,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.share.ActBase',
+      '10': 'act'
+    },
+    {
+      '1': 'answer',
+      '3': 7,
+      '4': 1,
+      '5': 11,
+      '6': '.vw.share.ServerAnswer',
+      '10': 'answer'
+    },
   ],
 };
 
@@ -256,4 +340,3 @@ const ActBaseResponse$json = {
 final $typed_data.Uint8List actBaseResponseDescriptor = $convert.base64Decode(
     'Cg9BY3RCYXNlUmVzcG9uc2USIwoDYWN0GAYgASgLMhEudncuc2hhcmUuQWN0QmFzZVIDYWN0Ei'
     '4KBmFuc3dlchgHIAEoCzIWLnZ3LnNoYXJlLlNlcnZlckFuc3dlclIGYW5zd2Vy');
-

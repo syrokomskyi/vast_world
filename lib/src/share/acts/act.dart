@@ -36,7 +36,7 @@ abstract class Act with HasProtoBaseMix, HasStringIdMix {
         type: type,
         spectatorId: spectatorId,
         planId: planId,
-        components: {for (final e in components.entries) e.key: e.value.base},
+        components: {for (final e in components.entries) e.key: e.value.base}.entries,
       );
 
   @override
@@ -122,7 +122,7 @@ ActBase jsonAsActBase(JsonMap json) => switch (json) {
             for (final c in components.entries)
               c.key!: ComponentBase.create()
                 ..mergeFromProto3Json(c.value as JsonMap)
-          },
+          }.entries,
         ),
       _ => throw IllegalArgumentError('json', json.sjson, StackTrace.current),
     };

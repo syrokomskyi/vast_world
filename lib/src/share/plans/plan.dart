@@ -44,7 +44,7 @@ class Plan extends Quant {
   PlanBase get base => PlanBase(
         hid: hid,
         uid: uid,
-        components: {for (final c in components) c.id: c.base},
+        components: {for (final c in components) c.id: c.base}.entries,
         exposedIds: exposedIds,
       );
 
@@ -227,7 +227,7 @@ PlanBase jsonAsPlanBase(JsonMap json) => switch (json) {
             for (final c in components.entries)
               c.key!: ComponentBase.create()
                 ..mergeFromProto3Json(c.value as JsonMap)
-          },
+          }.entries,
           exposedIds: [
             for (final o in (json['exposedIds'] as List<Object?>?) ?? [])
               o as String

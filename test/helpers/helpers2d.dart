@@ -71,10 +71,10 @@ void checkFileStructurePlan(
   expect(map.getAttribute('infinite') ?? '0', infinite ? '1' : '0');
 
   // imagelayer
-  final imageLayer = map.findElements('imagelayer').firstOrNull;
+  final imageLayer = map.getElement('imagelayer');
   expect(imageLayer?.getAttribute('name'), imageLayerName);
 
-  final imageLayerImage = imageLayer?.findElements('image').firstOrNull;
+  final imageLayerImage = imageLayer?.getElement('image');
   expect(imageLayerImage?.getAttribute('source'), imageLayerImageSource);
 
   // tilesets
@@ -85,7 +85,7 @@ void checkFileStructurePlan(
   expect(tsis, containsAll(tilesetImageSources));
 
   // objectgroup
-  final objectgroup = map.findElements('objectgroup').firstOrNull;
+  final objectgroup = map.getElement('objectgroup');
   expect(objectgroup?.getAttribute('name'), objectGroupName);
 
   final objects = objectgroup?.findElements('object') ?? [];

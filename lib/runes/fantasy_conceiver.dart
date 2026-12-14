@@ -7,7 +7,7 @@ import 'package:grpc/grpc.dart' as grpc;
 import 'package:id_gen/id_gen_helpers.dart';
 import 'package:image/image.dart' as image;
 import 'package:thematic_names/thematic_names.dart';
-import 'package:uni_color_name/uni_color_name.dart';
+import 'package:uni_color_name/uni_color_name.dart' hide Names;
 
 import '../vast_world_maia.dart' as maia hide ServiceBase;
 import '../vast_world_syrokomskyi.dart' as syrokomskyi;

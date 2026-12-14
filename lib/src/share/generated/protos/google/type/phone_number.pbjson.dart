@@ -1,13 +1,15 @@
+// This is a generated file - do not edit.
 //
-//  Generated code. Do not modify.
-//  source: google/type/phone_number.proto
-//
-// @dart = 2.12
+// Generated from google/type/phone_number.proto.
+
+// @dart = 3.3
 
 // ignore_for_file: annotate_overrides, camel_case_types, comment_references
-// ignore_for_file: constant_identifier_names, library_prefixes
-// ignore_for_file: non_constant_identifier_names, prefer_final_fields
-// ignore_for_file: unnecessary_import, unnecessary_this, unused_import
+// ignore_for_file: constant_identifier_names
+// ignore_for_file: curly_braces_in_flow_control_structures
+// ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
+// ignore_for_file: unused_import
 
 import 'dart:convert' as $convert;
 import 'dart:core' as $core;
@@ -18,7 +20,15 @@ const PhoneNumber$json = {
   '1': 'PhoneNumber',
   '2': [
     {'1': 'e164_number', '3': 1, '4': 1, '5': 9, '9': 0, '10': 'e164Number'},
-    {'1': 'short_code', '3': 2, '4': 1, '5': 11, '6': '.google.type.PhoneNumber.ShortCode', '9': 0, '10': 'shortCode'},
+    {
+      '1': 'short_code',
+      '3': 2,
+      '4': 1,
+      '5': 11,
+      '6': '.google.type.PhoneNumber.ShortCode',
+      '9': 0,
+      '10': 'shortCode'
+    },
     {'1': 'extension', '3': 3, '4': 1, '5': 9, '10': 'extension'},
   ],
   '3': [PhoneNumber_ShortCode$json],
@@ -43,4 +53,3 @@ final $typed_data.Uint8List phoneNumberDescriptor = $convert.base64Decode(
     'cnRDb2RlEhwKCWV4dGVuc2lvbhgDIAEoCVIJZXh0ZW5zaW9uGkQKCVNob3J0Q29kZRIfCgtyZW'
     'dpb25fY29kZRgBIAEoCVIKcmVnaW9uQ29kZRIWCgZudW1iZXIYAiABKAlSBm51bWJlckIGCgRr'
     'aW5k');
-
