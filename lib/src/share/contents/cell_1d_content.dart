@@ -14,7 +14,7 @@ class Cell1DContent<T> extends Content {
   final T defaults;
 
   @override
-  bool isEmpty() => data.firstWhereOrNull((e) => e != defaults) != null;
+  bool isEmpty() => data.firstWhereOrNull((e) => e != defaults) == null;
 
   int index(List<int> li) => li.single;
 
