@@ -12,14 +12,23 @@ class Geometry2DComponent extends Component<Geometry2DT> {
   @override
   void initv(Geometry2DT v) {
     shape = v.shape ?? const InfinityShape();
-    final axisSize = v.axisSize ?? shape.size;
     final scale = v.scale ?? 0;
     final unitType = v.unitType ?? UnitType.undefined;
     realSize = v.realSize ??
         (
-          Unit(axisSize.x * scale, unitType),
-          Unit(axisSize.y * scale, unitType),
+          Unit((v.axisSize ?? shape.size).x * scale, unitType),
+          Unit((v.axisSize ?? shape.size).y * scale, unitType),
         );
+    // The axis resolution is canonical: either given directly or derived
+    // once from the real size and scale. Storing it breaks the former
+    // `axisSize` <-> `scale` getter cycle that infinitely recursed.
+    _axisSize = v.axisSize ??
+        (scale != 0
+            ? Vector2(
+                realWidth.value / scale,
+                realHeight.value / scale,
+              )
+            : shape.size);
   }
 
   @override
@@ -43,8 +52,9 @@ class Geometry2DComponent extends Component<Geometry2DT> {
   static const defaultAnchor2D = Anchor2D.topLeft;
   static const defaultAxisType = AxisType.loop;
 
-  Vector2 get axisSize =>
-      Vector2(realWidth.value / scale, realHeight.value / scale);
+  late final Vector2 _axisSize;
+
+  Vector2 get axisSize => _axisSize;
   int get axisWidth => axisSize.x.round();
   int get axisHeight => axisSize.y.round();
   List<int> get axisAbsSizes => [axisWidth, axisHeight];
